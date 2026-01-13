@@ -1,0 +1,1201 @@
+Order_ID,Customer_ID,Product_Category,Product_Price,Quantity,Discount_Percent,Sales_Amount,Payment_Mode,City,Order_Date
+1001,2860,Furniture,10849,9,0,3295,Cash,Mumbai,2023-01-01
+1002,3294,Electronics,38695,1,0,97962,Credit Card,Bengaluru,2023-01-02
+1003,3130,Clothing,25221,4,20,45764,Debit Card,Bengaluru,2023-01-03
+1004,3095,Groceries,37587,3,5,73333,Debit Card,Bengaluru,2023-01-04
+1005,3638,Clothing,28511,2,15,3584,UPI,Bengaluru,2023-01-05
+1006,4169,Clothing,33461,8,15,96365,Credit Card,Delhi,2023-01-06
+1007,2466,Groceries,21323,7,20,77146,Debit Card,Chennai,2023-01-07
+1008,3238,Clothing,7494,9,20,1231,UPI,Hyderabad,2023-01-08
+1009,2330,Groceries,14156,2,5,1629,Credit Card,Mumbai,2023-01-09
+1010,3482,Electronics,28480,4,5,28522,Debit Card,Bengaluru,2023-01-10
+1011,4135,Groceries,26135,6,0,2105,Cash,Chennai,2023-01-11
+1012,4919,Groceries,30720,3,15,78006,Net Banking,Hyderabad,2023-01-12
+1013,2130,Furniture,19977,8,15,44630,Credit Card,Chennai,2023-01-13
+1014,3685,Groceries,43504,3,20,29765,UPI,Delhi,2023-01-14
+1015,2769,Groceries,31011,2,0,32830,Credit Card,Hyderabad,2023-01-15
+1016,4391,Electronics,32884,3,15,68969,UPI,Chennai,2023-01-16
+1017,3515,Furniture,3291,6,0,15687,Credit Card,Delhi,2023-01-17
+1018,4853,Books,33260,2,0,26291,UPI,Chennai,2023-01-18
+1019,4433,Electronics,25100,8,20,90936,Debit Card,Chennai,2023-01-19
+1020,3215,Electronics,39140,1,0,71110,Cash,Hyderabad,2023-01-20
+1021,2955,Books,49823,7,5,92462,Debit Card,Delhi,2023-01-21
+1022,4324,Groceries,3731,2,5,40367,Cash,Bengaluru,2023-01-22
+1023,3184,Clothing,6272,6,10,1393,Debit Card,Mumbai,2023-01-23
+1024,2459,Furniture,42180,2,20,20273,Debit Card,Hyderabad,2023-01-24
+1025,2021,Clothing,23661,2,10,4739,Credit Card,Delhi,2023-01-25
+1026,4300,Books,24917,8,5,21363,Net Banking,Chennai,2023-01-26
+1027,2747,Electronics,20381,2,10,51915,UPI,Delhi,2023-01-27
+1028,4904,Electronics,28771,7,20,69468,UPI,Mumbai,2023-01-28
+1029,2474,Furniture,25464,3,20,60930,UPI,Mumbai,2023-01-29
+1030,3082,Electronics,41774,8,0,2015,Cash,Bengaluru,2023-01-30
+1031,4558,Electronics,27525,7,15,97706,UPI,Bengaluru,2023-01-31
+1032,4047,Furniture,28702,8,0,15105,UPI,Mumbai,2023-02-01
+1033,4747,Furniture,23353,7,20,56740,Credit Card,Hyderabad,2023-02-02
+1034,2975,Books,23572,6,5,6086,Debit Card,Hyderabad,2023-02-03
+1035,3806,Electronics,49330,7,5,31686,UPI,Chennai,2023-02-04
+1036,2189,Electronics,8180,5,0,27428,Net Banking,Bengaluru,2023-02-05
+1037,4734,Books,7199,7,20,98764,UPI,Chennai,2023-02-06
+1038,2562,Groceries,25531,1,5,83587,Cash,Bengaluru,2023-02-07
+1039,3899,Groceries,31286,1,20,87529,Cash,Mumbai,2023-02-08
+1040,3267,Groceries,47784,9,5,21211,Cash,Hyderabad,2023-02-09
+1041,4879,Books,30211,5,20,55462,UPI,Hyderabad,2023-02-10
+1042,3528,Electronics,39951,5,10,20539,Credit Card,Mumbai,2023-02-11
+1043,2646,Books,22714,3,20,37061,Net Banking,Chennai,2023-02-12
+1044,4068,Books,26824,5,20,75983,UPI,Chennai,2023-02-13
+1045,4888,Groceries,42091,3,0,98371,Credit Card,Delhi,2023-02-14
+1046,4214,Clothing,5040,9,10,81895,Credit Card,Bengaluru,2023-02-15
+1047,3297,Electronics,28858,9,15,89158,UPI,Chennai,2023-02-16
+1048,4435,Groceries,36324,6,0,2077,UPI,Mumbai,2023-02-17
+1049,2600,Clothing,7888,1,15,28850,Credit Card,Chennai,2023-02-18
+1050,4363,Clothing,28182,7,5,34298,Credit Card,Hyderabad,2023-02-19
+1051,4061,Furniture,24134,7,15,97934,Credit Card,Bengaluru,2023-02-20
+1052,2241,Electronics,35579,4,20,81917,UPI,Delhi,2023-02-21
+1053,4041,Clothing,11380,8,15,11285,Credit Card,Bengaluru,2023-02-22
+1054,4824,Groceries,18152,6,0,72727,Cash,Hyderabad,2023-02-23
+1055,4612,Furniture,16631,4,0,62457,UPI,Hyderabad,2023-02-24
+1056,4945,Electronics,22904,4,15,65931,Cash,Hyderabad,2023-02-25
+1057,3363,Books,29003,2,0,17797,Debit Card,Hyderabad,2023-02-26
+1058,4139,Groceries,44957,2,0,72394,UPI,Mumbai,2023-02-27
+1059,3390,Clothing,10242,4,15,64272,Debit Card,Delhi,2023-02-28
+1060,3478,Clothing,49617,5,10,20081,Credit Card,Hyderabad,2023-03-01
+1061,4556,Groceries,48455,8,10,55692,Credit Card,Hyderabad,2023-03-02
+1062,2775,Clothing,9966,6,5,1962,Net Banking,Chennai,2023-03-03
+1063,2034,Furniture,4631,4,0,64673,Credit Card,Delhi,2023-03-04
+1064,4253,Electronics,45554,7,15,16011,Debit Card,Bengaluru,2023-03-05
+1065,3955,Furniture,38198,8,0,76606,Credit Card,Delhi,2023-03-06
+1066,3585,Clothing,38378,2,20,49165,UPI,Delhi,2023-03-07
+1067,3021,Books,28238,7,0,44914,Credit Card,Delhi,2023-03-08
+1068,4613,Electronics,27165,2,0,81510,Net Banking,Hyderabad,2023-03-09
+1069,3129,Electronics,30056,2,10,73073,Credit Card,Hyderabad,2023-03-10
+1070,3500,Groceries,41832,8,15,94165,Debit Card,Mumbai,2023-03-11
+1071,2702,Groceries,39361,2,0,13886,Debit Card,Bengaluru,2023-03-12
+1072,4449,Books,10859,9,10,54960,Credit Card,Chennai,2023-03-13
+1073,4777,Electronics,5539,1,5,6721,Debit Card,Delhi,2023-03-14
+1074,3579,Books,47341,9,10,23974,Debit Card,Bengaluru,2023-03-15
+1075,2161,Groceries,42633,1,10,21545,Net Banking,Bengaluru,2023-03-16
+1076,2201,Groceries,28370,2,10,91819,UPI,Mumbai,2023-03-17
+1077,3981,Electronics,13379,6,0,5422,Net Banking,Chennai,2023-03-18
+1078,2995,Furniture,39379,6,0,23206,Cash,Delhi,2023-03-19
+1079,4317,Clothing,44351,1,5,43271,Net Banking,Chennai,2023-03-20
+1080,2815,Groceries,23988,7,20,52835,Credit Card,Mumbai,2023-03-21
+1081,2455,Groceries,17730,8,20,98515,UPI,Hyderabad,2023-03-22
+1082,3275,Furniture,35244,2,20,53449,Credit Card,Bengaluru,2023-03-23
+1083,3016,Furniture,31282,8,5,71214,Cash,Delhi,2023-03-24
+1084,4343,Books,25638,9,20,96058,UPI,Hyderabad,2023-03-25
+1085,4767,Books,11924,6,20,15740,Debit Card,Mumbai,2023-03-26
+1086,2337,Clothing,32225,5,10,92256,Net Banking,Chennai,2023-03-27
+1087,2878,Clothing,7079,9,0,3216,Credit Card,Bengaluru,2023-03-28
+1088,3076,Electronics,26289,9,0,17074,Cash,Delhi,2023-03-29
+1089,2791,Books,42700,1,10,83755,Debit Card,Hyderabad,2023-03-30
+1090,4264,Groceries,12604,3,10,74217,Net Banking,Hyderabad,2023-03-31
+1091,2763,Books,20769,9,10,44566,Debit Card,Bengaluru,2023-04-01
+1092,4235,Groceries,7010,2,0,62326,Net Banking,Chennai,2023-04-02
+1093,2379,Furniture,46957,4,20,20713,UPI,Mumbai,2023-04-03
+1094,2492,Books,35064,4,10,72416,Debit Card,Chennai,2023-04-04
+1095,3180,Furniture,20231,2,5,66651,Debit Card,Chennai,2023-04-05
+1096,4062,Clothing,25327,3,10,51406,Debit Card,Chennai,2023-04-06
+1097,2064,Clothing,6078,3,15,963,UPI,Bengaluru,2023-04-07
+1098,4568,Electronics,22091,1,10,32473,Cash,Bengaluru,2023-04-08
+1099,3367,Books,17253,6,0,75194,Net Banking,Mumbai,2023-04-09
+1100,3152,Furniture,33648,8,10,21151,Debit Card,Chennai,2023-04-10
+1101,4027,Groceries,42776,3,15,69194,UPI,Bengaluru,2023-04-11
+1102,4695,Clothing,39171,5,5,20508,Cash,Mumbai,2023-04-12
+1103,3495,Clothing,47554,1,20,70974,Net Banking,Mumbai,2023-04-13
+1104,3162,Groceries,4083,7,10,38685,UPI,Chennai,2023-04-14
+1105,3522,Furniture,9603,1,15,88424,Net Banking,Delhi,2023-04-15
+1106,4640,Furniture,30021,9,15,74917,Debit Card,Chennai,2023-04-16
+1107,2391,Books,17005,8,5,71639,Cash,Delhi,2023-04-17
+1108,3698,Books,45938,7,0,35480,UPI,Mumbai,2023-04-18
+1109,2418,Electronics,24053,7,10,23004,Cash,Bengaluru,2023-04-19
+1110,4336,Clothing,26906,5,15,55470,Debit Card,Hyderabad,2023-04-20
+1111,2378,Books,45100,5,5,17266,Cash,Mumbai,2023-04-21
+1112,3796,Furniture,22268,5,20,94422,Cash,Bengaluru,2023-04-22
+1113,4278,Groceries,4683,1,15,12195,Credit Card,Mumbai,2023-04-23
+1114,4088,Furniture,38814,8,5,18296,Cash,Chennai,2023-04-24
+1115,4182,Clothing,49245,1,0,43043,Net Banking,Delhi,2023-04-25
+1116,2200,Furniture,39996,4,0,15059,UPI,Mumbai,2023-04-26
+1117,3863,Electronics,11989,9,15,33639,Credit Card,Bengaluru,2023-04-27
+1118,2779,Clothing,27513,9,15,9302,UPI,Chennai,2023-04-28
+1119,4977,Groceries,12375,5,10,74343,UPI,Hyderabad,2023-04-29
+1120,2502,Electronics,2561,4,5,40705,Debit Card,Chennai,2023-04-30
+1121,4454,Clothing,14391,3,15,99250,Debit Card,Delhi,2023-05-01
+1122,3751,Groceries,46904,3,10,34659,Credit Card,Chennai,2023-05-02
+1123,2804,Electronics,11535,5,10,12016,Debit Card,Hyderabad,2023-05-03
+1124,4146,Electronics,28035,1,15,50992,Debit Card,Bengaluru,2023-05-04
+1125,4731,Clothing,33553,5,0,29586,Debit Card,Mumbai,2023-05-05
+1126,3895,Books,18644,6,5,30980,UPI,Delhi,2023-05-06
+1127,4773,Electronics,12358,7,5,52591,Credit Card,Hyderabad,2023-05-07
+1128,3570,Electronics,30941,9,0,48266,UPI,Delhi,2023-05-08
+1129,2960,Groceries,48858,3,15,39237,Net Banking,Chennai,2023-05-09
+1130,4660,Furniture,49290,2,5,9765,UPI,Delhi,2023-05-10
+1131,3485,Clothing,10836,3,15,71490,Net Banking,Hyderabad,2023-05-11
+1132,4690,Clothing,37743,9,15,92217,Cash,Mumbai,2023-05-12
+1133,3028,Books,44050,7,10,15886,Cash,Mumbai,2023-05-13
+1134,2502,Books,35064,9,0,37925,Net Banking,Delhi,2023-05-14
+1135,4814,Clothing,28144,2,15,43754,Net Banking,Bengaluru,2023-05-15
+1136,2397,Books,40033,5,20,90363,UPI,Delhi,2023-05-16
+1137,2870,Groceries,16097,4,0,54134,Net Banking,Chennai,2023-05-17
+1138,4842,Clothing,14315,2,5,87217,Credit Card,Mumbai,2023-05-18
+1139,2392,Books,33169,9,10,48162,Cash,Mumbai,2023-05-19
+1140,2206,Clothing,24011,9,5,87488,Cash,Mumbai,2023-05-20
+1141,3038,Furniture,17130,6,5,99787,Net Banking,Bengaluru,2023-05-21
+1142,3881,Electronics,29434,6,0,88027,Debit Card,Bengaluru,2023-05-22
+1143,4939,Clothing,14671,8,5,75952,Debit Card,Hyderabad,2023-05-23
+1144,3484,Electronics,42819,6,15,10643,Net Banking,Delhi,2023-05-24
+1145,2863,Books,29027,1,5,91891,Credit Card,Delhi,2023-05-25
+1146,4790,Electronics,20814,4,10,16081,Debit Card,Chennai,2023-05-26
+1147,2563,Clothing,43641,7,10,67943,Net Banking,Mumbai,2023-05-27
+1148,3020,Furniture,23487,2,20,29924,Credit Card,Bengaluru,2023-05-28
+1149,2095,Books,28544,9,10,89344,Credit Card,Chennai,2023-05-29
+1150,3923,Clothing,49008,8,5,42484,UPI,Chennai,2023-05-30
+1151,3757,Books,20021,8,10,42005,Credit Card,Bengaluru,2023-05-31
+1152,4532,Groceries,13157,7,0,63199,Debit Card,Delhi,2023-06-01
+1153,4278,Electronics,45368,4,10,27457,Debit Card,Mumbai,2023-06-02
+1154,4796,Groceries,24958,2,15,25964,Net Banking,Delhi,2023-06-03
+1155,3678,Clothing,48789,3,0,24149,Net Banking,Chennai,2023-06-04
+1156,2540,Furniture,44738,6,20,42565,Credit Card,Mumbai,2023-06-05
+1157,3059,Books,26162,5,15,93161,Cash,Hyderabad,2023-06-06
+1158,4572,Electronics,36950,8,5,35258,UPI,Chennai,2023-06-07
+1159,3183,Books,46586,6,5,6096,Cash,Delhi,2023-06-08
+1160,3722,Clothing,20667,6,5,16874,Credit Card,Delhi,2023-06-09
+1161,3819,Books,29839,1,15,4275,Credit Card,Delhi,2023-06-10
+1162,4625,Electronics,43385,4,15,27888,Cash,Bengaluru,2023-06-11
+1163,4729,Clothing,3854,5,15,21529,UPI,Chennai,2023-06-12
+1164,4604,Books,27144,3,0,84481,Cash,Mumbai,2023-06-13
+1165,3597,Furniture,1824,9,0,54139,Net Banking,Delhi,2023-06-14
+1166,4693,Clothing,1476,1,5,15145,Debit Card,Delhi,2023-06-15
+1167,2795,Clothing,8806,6,10,31605,Net Banking,Bengaluru,2023-06-16
+1168,3051,Furniture,8994,6,5,14168,Debit Card,Mumbai,2023-06-17
+1169,3643,Groceries,18137,5,20,16460,Credit Card,Chennai,2023-06-18
+1170,3363,Electronics,18550,5,0,11857,UPI,Hyderabad,2023-06-19
+1171,3981,Groceries,16506,5,15,65104,Cash,Bengaluru,2023-06-20
+1172,3354,Books,29825,6,0,52296,UPI,Chennai,2023-06-21
+1173,3663,Furniture,6026,8,15,16304,Cash,Hyderabad,2023-06-22
+1174,3529,Groceries,39119,2,20,15126,Net Banking,Delhi,2023-06-23
+1175,4038,Clothing,9596,6,20,28632,Net Banking,Delhi,2023-06-24
+1176,3496,Books,36168,1,0,8451,Cash,Mumbai,2023-06-25
+1177,4237,Books,29906,4,15,6949,UPI,Hyderabad,2023-06-26
+1178,3408,Groceries,22763,3,20,19565,Cash,Delhi,2023-06-27
+1179,3400,Groceries,41421,9,5,9630,Credit Card,Delhi,2023-06-28
+1180,3306,Furniture,36595,3,5,89860,Net Banking,Mumbai,2023-06-29
+1181,4680,Electronics,22756,6,15,62787,Credit Card,Chennai,2023-06-30
+1182,4675,Groceries,25960,1,0,52202,Net Banking,Delhi,2023-07-01
+1183,2972,Groceries,49766,6,20,37493,Net Banking,Bengaluru,2023-07-02
+1184,3768,Clothing,16932,4,0,32375,Debit Card,Bengaluru,2023-07-03
+1185,3282,Books,38887,8,5,6554,Credit Card,Chennai,2023-07-04
+1186,2709,Electronics,48331,9,20,49017,Credit Card,Hyderabad,2023-07-05
+1187,3479,Clothing,21827,4,0,76868,Debit Card,Mumbai,2023-07-06
+1188,3434,Furniture,42915,6,10,30170,UPI,Bengaluru,2023-07-07
+1189,2648,Furniture,29645,1,15,49612,Credit Card,Bengaluru,2023-07-08
+1190,2317,Groceries,44622,4,15,88888,Cash,Chennai,2023-07-09
+1191,3257,Groceries,2620,7,10,89656,Debit Card,Hyderabad,2023-07-10
+1192,2683,Furniture,3181,1,5,28807,Credit Card,Hyderabad,2023-07-11
+1193,2663,Groceries,34296,8,20,67587,UPI,Chennai,2023-07-12
+1194,3998,Electronics,36835,6,15,48422,Credit Card,Bengaluru,2023-07-13
+1195,3631,Groceries,39313,5,10,63580,Net Banking,Mumbai,2023-07-14
+1196,3495,Books,14666,9,10,93848,Cash,Bengaluru,2023-07-15
+1197,3136,Groceries,14142,2,5,79835,Debit Card,Hyderabad,2023-07-16
+1198,3853,Clothing,25598,5,5,26812,Net Banking,Bengaluru,2023-07-17
+1199,3520,Electronics,11429,6,0,67485,UPI,Mumbai,2023-07-18
+1200,4489,Clothing,31756,7,15,58108,Net Banking,Delhi,2023-07-19
+1201,2563,Clothing,2259,5,0,90462,Net Banking,Bengaluru,2023-07-20
+1202,3291,Books,38000,9,10,40777,UPI,Chennai,2023-07-21
+1203,3636,Electronics,19463,1,20,32051,Net Banking,Delhi,2023-07-22
+1204,4999,Electronics,47801,7,20,90313,Debit Card,Chennai,2023-07-23
+1205,2698,Electronics,43341,7,5,57097,Credit Card,Chennai,2023-07-24
+1206,4160,Electronics,19133,4,20,45712,Net Banking,Chennai,2023-07-25
+1207,2001,Electronics,10905,9,20,10137,Debit Card,Bengaluru,2023-07-26
+1208,2641,Books,35951,5,20,43758,Credit Card,Hyderabad,2023-07-27
+1209,4267,Groceries,26932,4,10,36193,Credit Card,Delhi,2023-07-28
+1210,3589,Clothing,14044,7,20,10324,Net Banking,Mumbai,2023-07-29
+1211,2854,Electronics,19973,4,20,27450,Debit Card,Hyderabad,2023-07-30
+1212,3759,Groceries,40472,3,20,23988,Net Banking,Bengaluru,2023-07-31
+1213,4432,Groceries,24028,9,0,715,UPI,Chennai,2023-08-01
+1214,3661,Clothing,15479,8,10,12023,Credit Card,Mumbai,2023-08-02
+1215,3153,Books,36851,1,5,76400,Net Banking,Delhi,2023-08-03
+1216,3076,Furniture,34646,7,0,69189,Credit Card,Hyderabad,2023-08-04
+1217,3707,Furniture,24386,9,15,24334,Debit Card,Hyderabad,2023-08-05
+1218,4777,Groceries,5210,8,10,34974,Cash,Mumbai,2023-08-06
+1219,3695,Clothing,12187,8,10,43566,Net Banking,Bengaluru,2023-08-07
+1220,3733,Furniture,23862,6,15,10900,Net Banking,Delhi,2023-08-08
+1221,3439,Groceries,17181,4,15,10845,Credit Card,Mumbai,2023-08-09
+1222,4294,Books,35047,8,15,34396,Debit Card,Chennai,2023-08-10
+1223,2835,Furniture,9696,3,5,85930,UPI,Delhi,2023-08-11
+1224,2202,Groceries,38119,9,20,29399,Debit Card,Hyderabad,2023-08-12
+1225,2122,Groceries,42103,2,10,28729,Net Banking,Mumbai,2023-08-13
+1226,2400,Electronics,18413,2,20,6083,UPI,Hyderabad,2023-08-14
+1227,2766,Books,47739,7,20,5397,Debit Card,Hyderabad,2023-08-15
+1228,2293,Electronics,1113,4,15,72037,Cash,Hyderabad,2023-08-16
+1229,4327,Clothing,49478,8,5,5067,Credit Card,Bengaluru,2023-08-17
+1230,4931,Electronics,23805,9,0,75307,Debit Card,Hyderabad,2023-08-18
+1231,2197,Electronics,1928,7,5,77739,Debit Card,Chennai,2023-08-19
+1232,3930,Furniture,8009,5,20,13829,Cash,Chennai,2023-08-20
+1233,4799,Groceries,38456,8,5,72292,Net Banking,Delhi,2023-08-21
+1234,4191,Books,13209,4,15,728,Credit Card,Hyderabad,2023-08-22
+1235,2608,Electronics,2123,2,0,90782,Debit Card,Hyderabad,2023-08-23
+1236,3147,Books,14637,6,15,82714,UPI,Mumbai,2023-08-24
+1237,2186,Electronics,26761,9,0,37552,Debit Card,Bengaluru,2023-08-25
+1238,4511,Clothing,38759,1,20,58269,Credit Card,Delhi,2023-08-26
+1239,3794,Electronics,33948,7,0,46532,Debit Card,Hyderabad,2023-08-27
+1240,2659,Furniture,37904,9,0,89221,Cash,Mumbai,2023-08-28
+1241,4811,Groceries,15479,9,0,34186,Debit Card,Bengaluru,2023-08-29
+1242,3955,Clothing,27866,3,5,77481,Debit Card,Delhi,2023-08-30
+1243,4450,Electronics,43690,5,5,99302,UPI,Delhi,2023-08-31
+1244,3369,Books,2663,8,20,63761,Cash,Hyderabad,2023-09-01
+1245,3986,Clothing,36160,8,0,3309,Cash,Delhi,2023-09-02
+1246,3534,Clothing,29297,4,10,42285,Debit Card,Mumbai,2023-09-03
+1247,2146,Electronics,3686,1,20,37047,UPI,Delhi,2023-09-04
+1248,4911,Clothing,16187,1,0,43318,Debit Card,Chennai,2023-09-05
+1249,3734,Books,48968,4,0,72427,Debit Card,Mumbai,2023-09-06
+1250,3843,Clothing,23325,6,5,66181,Credit Card,Bengaluru,2023-09-07
+1251,2488,Books,29850,8,20,79965,Credit Card,Bengaluru,2023-09-08
+1252,4976,Electronics,6743,6,0,90362,UPI,Hyderabad,2023-09-09
+1253,3959,Groceries,27623,9,0,96027,Net Banking,Hyderabad,2023-09-10
+1254,3663,Clothing,36827,9,20,37833,Credit Card,Chennai,2023-09-11
+1255,4598,Groceries,11105,2,10,17076,Net Banking,Bengaluru,2023-09-12
+1256,4385,Books,43643,1,20,39905,Cash,Bengaluru,2023-09-13
+1257,4919,Clothing,261,2,20,94500,Credit Card,Bengaluru,2023-09-14
+1258,2640,Furniture,16129,5,10,74279,Credit Card,Bengaluru,2023-09-15
+1259,3802,Groceries,49845,4,20,32101,UPI,Delhi,2023-09-16
+1260,4520,Clothing,14326,4,0,68446,Net Banking,Mumbai,2023-09-17
+1261,3969,Groceries,28831,9,20,67856,Credit Card,Mumbai,2023-09-18
+1262,4198,Clothing,44022,8,10,52616,Credit Card,Chennai,2023-09-19
+1263,3438,Electronics,44948,6,15,63394,UPI,Delhi,2023-09-20
+1264,3634,Groceries,3490,1,20,35135,UPI,Bengaluru,2023-09-21
+1265,2262,Furniture,6097,2,5,7965,Net Banking,Bengaluru,2023-09-22
+1266,3787,Furniture,12793,6,0,57254,Cash,Hyderabad,2023-09-23
+1267,4191,Books,49915,2,0,98475,Cash,Hyderabad,2023-09-24
+1268,4393,Clothing,42192,5,5,93350,Debit Card,Chennai,2023-09-25
+1269,2623,Groceries,641,5,5,85619,Credit Card,Bengaluru,2023-09-26
+1270,3016,Books,21917,6,20,93191,Net Banking,Chennai,2023-09-27
+1271,2880,Groceries,37961,6,5,39371,Credit Card,Delhi,2023-09-28
+1272,4049,Clothing,13528,6,15,63374,Net Banking,Mumbai,2023-09-29
+1273,4944,Furniture,44034,2,10,78233,Net Banking,Bengaluru,2023-09-30
+1274,3327,Electronics,48931,3,5,30011,Net Banking,Delhi,2023-10-01
+1275,4301,Furniture,10358,6,5,81460,Credit Card,Bengaluru,2023-10-02
+1276,2452,Books,16144,8,15,49321,UPI,Hyderabad,2023-10-03
+1277,3183,Electronics,29511,1,0,66276,Credit Card,Chennai,2023-10-04
+1278,4056,Books,5569,1,0,70667,Net Banking,Hyderabad,2023-10-05
+1279,3682,Clothing,28954,2,20,75635,Debit Card,Mumbai,2023-10-06
+1280,4863,Electronics,6356,6,15,44962,Cash,Hyderabad,2023-10-07
+1281,4255,Books,10820,9,10,61882,Net Banking,Bengaluru,2023-10-08
+1282,3154,Clothing,34037,4,10,90694,Debit Card,Hyderabad,2023-10-09
+1283,2403,Furniture,33698,3,15,33074,UPI,Bengaluru,2023-10-10
+1284,4199,Clothing,1751,8,10,42410,Net Banking,Mumbai,2023-10-11
+1285,4101,Groceries,19294,9,0,74031,Debit Card,Hyderabad,2023-10-12
+1286,3696,Clothing,25151,5,10,25686,Net Banking,Chennai,2023-10-13
+1287,2627,Clothing,27486,9,10,95281,Credit Card,Chennai,2023-10-14
+1288,2586,Groceries,9618,2,15,23313,Debit Card,Chennai,2023-10-15
+1289,3648,Books,46126,3,15,79312,Credit Card,Hyderabad,2023-10-16
+1290,3443,Books,16284,7,10,86025,Credit Card,Hyderabad,2023-10-17
+1291,3445,Clothing,33887,7,5,78782,Debit Card,Hyderabad,2023-10-18
+1292,2103,Groceries,21721,6,15,19057,Cash,Bengaluru,2023-10-19
+1293,2253,Groceries,10128,6,20,28560,Debit Card,Mumbai,2023-10-20
+1294,4557,Furniture,12548,2,20,59366,Cash,Chennai,2023-10-21
+1295,3496,Books,45353,6,0,72604,Net Banking,Bengaluru,2023-10-22
+1296,2098,Electronics,34151,4,10,85077,Net Banking,Chennai,2023-10-23
+1297,4200,Books,49911,3,5,6580,Debit Card,Bengaluru,2023-10-24
+1298,3884,Books,30547,2,0,14354,Net Banking,Hyderabad,2023-10-25
+1299,4961,Furniture,18494,1,10,68195,UPI,Chennai,2023-10-26
+1300,3919,Electronics,34601,5,15,27525,Credit Card,Hyderabad,2023-10-27
+1301,2877,Furniture,30354,2,20,53482,Credit Card,Chennai,2023-10-28
+1302,2337,Electronics,18609,2,5,41581,Cash,Delhi,2023-10-29
+1303,4869,Clothing,49098,7,20,4868,Net Banking,Bengaluru,2023-10-30
+1304,2956,Electronics,14572,8,15,27594,Cash,Delhi,2023-10-31
+1305,3704,Furniture,45757,8,10,46540,Credit Card,Bengaluru,2023-11-01
+1306,2160,Books,3571,4,15,67266,Credit Card,Mumbai,2023-11-02
+1307,3603,Electronics,41896,1,15,83553,Net Banking,Chennai,2023-11-03
+1308,4848,Electronics,30368,7,20,24491,UPI,Mumbai,2023-11-04
+1309,2397,Groceries,8429,1,5,1801,UPI,Mumbai,2023-11-05
+1310,3300,Books,34965,4,15,29110,Net Banking,Bengaluru,2023-11-06
+1311,2815,Clothing,46950,8,20,81963,Net Banking,Delhi,2023-11-07
+1312,3527,Furniture,46798,2,5,35178,Cash,Hyderabad,2023-11-08
+1313,3919,Clothing,28372,6,10,24966,Net Banking,Bengaluru,2023-11-09
+1314,3415,Books,42945,6,10,80940,UPI,Hyderabad,2023-11-10
+1315,3158,Electronics,6497,9,0,41375,Net Banking,Mumbai,2023-11-11
+1316,3218,Electronics,32473,5,20,26581,Cash,Hyderabad,2023-11-12
+1317,2400,Books,35625,4,5,24854,Cash,Delhi,2023-11-13
+1318,2639,Electronics,24670,5,15,93797,Cash,Bengaluru,2023-11-14
+1319,4735,Electronics,18384,5,10,18800,Cash,Delhi,2023-11-15
+1320,2459,Electronics,19094,8,5,64884,Debit Card,Delhi,2023-11-16
+1321,2954,Furniture,23384,8,20,95527,Net Banking,Bengaluru,2023-11-17
+1322,2469,Furniture,17933,2,0,61392,Credit Card,Delhi,2023-11-18
+1323,3045,Groceries,25222,7,10,36025,Net Banking,Chennai,2023-11-19
+1324,4797,Clothing,5117,8,5,27032,Debit Card,Chennai,2023-11-20
+1325,3693,Books,16470,6,5,6964,Cash,Chennai,2023-11-21
+1326,4085,Books,29352,5,5,17062,Debit Card,Hyderabad,2023-11-22
+1327,4277,Books,8099,9,20,56014,UPI,Delhi,2023-11-23
+1328,2562,Groceries,22536,3,20,74719,UPI,Bengaluru,2023-11-24
+1329,4485,Furniture,43063,4,20,33134,Net Banking,Bengaluru,2023-11-25
+1330,3799,Groceries,2196,9,15,560,Net Banking,Hyderabad,2023-11-26
+1331,4074,Books,48301,6,5,9769,Credit Card,Bengaluru,2023-11-27
+1332,2225,Clothing,25379,8,10,63643,Credit Card,Chennai,2023-11-28
+1333,2797,Electronics,43463,7,20,23565,UPI,Delhi,2023-11-29
+1334,4331,Furniture,48809,2,20,3395,Cash,Bengaluru,2023-11-30
+1335,4926,Furniture,26301,3,5,81359,Debit Card,Bengaluru,2023-12-01
+1336,2959,Groceries,19815,1,20,12852,Credit Card,Mumbai,2023-12-02
+1337,3504,Furniture,29409,9,15,50237,Credit Card,Mumbai,2023-12-03
+1338,2452,Books,15178,7,15,96926,Cash,Mumbai,2023-12-04
+1339,2815,Books,5205,1,20,32516,Cash,Delhi,2023-12-05
+1340,2658,Groceries,29412,3,5,61804,Net Banking,Chennai,2023-12-06
+1341,2546,Books,2939,4,5,12462,Debit Card,Chennai,2023-12-07
+1342,3215,Clothing,3484,4,5,33802,Cash,Chennai,2023-12-08
+1343,2016,Groceries,43719,5,0,85882,Credit Card,Delhi,2023-12-09
+1344,3243,Clothing,42921,3,20,4511,Credit Card,Delhi,2023-12-10
+1345,4205,Electronics,13593,3,5,20282,UPI,Mumbai,2023-12-11
+1346,4524,Clothing,17169,1,15,68191,Cash,Bengaluru,2023-12-12
+1347,3069,Electronics,47007,7,10,40225,Net Banking,Hyderabad,2023-12-13
+1348,4565,Electronics,7631,1,10,9696,Debit Card,Hyderabad,2023-12-14
+1349,4146,Clothing,37151,2,5,43959,Net Banking,Bengaluru,2023-12-15
+1350,3768,Groceries,7836,4,10,87745,Credit Card,Mumbai,2023-12-16
+1351,3060,Books,7810,4,10,79363,Net Banking,Bengaluru,2023-12-17
+1352,4327,Books,1719,5,0,33269,Credit Card,Bengaluru,2023-12-18
+1353,4544,Electronics,14075,2,15,25200,Credit Card,Hyderabad,2023-12-19
+1354,2301,Electronics,45703,4,15,80856,Credit Card,Mumbai,2023-12-20
+1355,2180,Groceries,23352,1,0,76927,Credit Card,Delhi,2023-12-21
+1356,2606,Furniture,15361,2,0,5769,Credit Card,Hyderabad,2023-12-22
+1357,2699,Clothing,1531,1,10,44380,UPI,Delhi,2023-12-23
+1358,2992,Electronics,9167,4,20,8820,Net Banking,Mumbai,2023-12-24
+1359,3139,Books,37581,4,10,50089,UPI,Bengaluru,2023-12-25
+1360,2190,Groceries,27137,7,0,76776,UPI,Chennai,2023-12-26
+1361,4300,Clothing,9657,9,15,36397,Cash,Chennai,2023-12-27
+1362,2980,Groceries,9535,9,10,59065,Cash,Mumbai,2023-12-28
+1363,4975,Clothing,37866,5,20,31430,Cash,Chennai,2023-12-29
+1364,4006,Clothing,262,1,10,57733,Debit Card,Delhi,2023-12-30
+1365,3184,Electronics,34842,1,5,83321,Cash,Chennai,2023-12-31
+1366,2127,Groceries,19775,6,10,14880,Net Banking,Mumbai,2024-01-01
+1367,4065,Groceries,8561,2,0,77396,UPI,Mumbai,2024-01-02
+1368,3816,Books,17115,8,15,71434,Net Banking,Delhi,2024-01-03
+1369,3758,Books,32691,9,15,56330,Cash,Chennai,2024-01-04
+1370,4613,Electronics,28147,4,0,6029,Debit Card,Chennai,2024-01-05
+1371,2569,Electronics,34882,5,5,95098,Debit Card,Bengaluru,2024-01-06
+1372,3346,Furniture,9933,8,0,83487,UPI,Hyderabad,2024-01-07
+1373,3895,Books,7996,3,10,49678,Net Banking,Mumbai,2024-01-08
+1374,4733,Clothing,33072,5,0,7437,Credit Card,Bengaluru,2024-01-09
+1375,2625,Groceries,49833,3,0,40386,Net Banking,Mumbai,2024-01-10
+1376,4901,Electronics,41900,3,5,50199,Cash,Bengaluru,2024-01-11
+1377,3686,Groceries,30608,3,10,76896,Credit Card,Hyderabad,2024-01-12
+1378,2154,Groceries,5447,7,20,91178,Debit Card,Bengaluru,2024-01-13
+1379,4537,Furniture,30414,7,20,25779,UPI,Mumbai,2024-01-14
+1380,3409,Books,2743,7,15,38606,UPI,Chennai,2024-01-15
+1381,2784,Electronics,40885,8,0,80237,Debit Card,Mumbai,2024-01-16
+1382,2245,Groceries,18781,5,15,41044,Cash,Delhi,2024-01-17
+1383,3500,Electronics,38428,5,5,9497,Debit Card,Delhi,2024-01-18
+1384,3705,Clothing,15992,4,20,86211,Cash,Delhi,2024-01-19
+1385,4806,Furniture,47399,7,0,41360,Credit Card,Delhi,2024-01-20
+1386,2537,Clothing,17173,4,5,3725,Debit Card,Hyderabad,2024-01-21
+1387,3890,Electronics,36868,2,5,59970,Cash,Chennai,2024-01-22
+1388,3841,Electronics,30782,4,0,64156,Credit Card,Chennai,2024-01-23
+1389,2920,Books,32362,8,5,52380,Debit Card,Mumbai,2024-01-24
+1390,4455,Groceries,31458,9,0,61578,UPI,Bengaluru,2024-01-25
+1391,2524,Groceries,14389,3,0,89146,Debit Card,Mumbai,2024-01-26
+1392,4875,Clothing,49923,7,10,76790,Net Banking,Mumbai,2024-01-27
+1393,3529,Furniture,8027,9,15,57133,Debit Card,Mumbai,2024-01-28
+1394,4950,Groceries,48430,4,5,27155,Net Banking,Mumbai,2024-01-29
+1395,2035,Books,1271,3,5,44101,Credit Card,Chennai,2024-01-30
+1396,2684,Clothing,12018,5,10,3614,Debit Card,Bengaluru,2024-01-31
+1397,2019,Clothing,42003,1,10,27002,Credit Card,Mumbai,2024-02-01
+1398,4368,Books,39210,3,10,50268,Credit Card,Chennai,2024-02-02
+1399,4559,Furniture,12029,8,20,48628,Cash,Mumbai,2024-02-03
+1400,2399,Books,2639,8,20,20528,Credit Card,Delhi,2024-02-04
+1401,4701,Furniture,36827,4,20,56065,Credit Card,Mumbai,2024-02-05
+1402,2971,Books,46051,2,0,83623,Debit Card,Mumbai,2024-02-06
+1403,3906,Books,22769,8,5,35833,Debit Card,Hyderabad,2024-02-07
+1404,4518,Electronics,5532,8,15,3674,UPI,Delhi,2024-02-08
+1405,3166,Clothing,20744,4,0,35898,Cash,Bengaluru,2024-02-09
+1406,3115,Books,18845,3,5,36429,Credit Card,Mumbai,2024-02-10
+1407,2833,Books,28328,2,5,4821,Cash,Bengaluru,2024-02-11
+1408,3823,Groceries,34621,9,10,96471,Net Banking,Delhi,2024-02-12
+1409,4774,Clothing,31803,1,10,55921,Credit Card,Mumbai,2024-02-13
+1410,3982,Groceries,27028,7,0,73135,Cash,Hyderabad,2024-02-14
+1411,2853,Clothing,18422,5,10,24260,UPI,Chennai,2024-02-15
+1412,2050,Groceries,22460,8,5,11860,UPI,Hyderabad,2024-02-16
+1413,2574,Books,29155,4,10,10813,Credit Card,Hyderabad,2024-02-17
+1414,3148,Books,42991,7,20,86498,Net Banking,Chennai,2024-02-18
+1415,4197,Electronics,16476,5,10,6301,UPI,Chennai,2024-02-19
+1416,4361,Groceries,6688,5,5,14630,UPI,Chennai,2024-02-20
+1417,4617,Furniture,25100,9,0,14771,Net Banking,Mumbai,2024-02-21
+1418,4352,Electronics,6404,9,15,16575,Cash,Bengaluru,2024-02-22
+1419,3715,Groceries,7445,9,10,19484,UPI,Bengaluru,2024-02-23
+1420,2681,Groceries,29400,6,5,88595,Debit Card,Chennai,2024-02-24
+1421,2837,Electronics,24359,6,15,61442,UPI,Hyderabad,2024-02-25
+1422,3077,Books,25570,5,15,13361,Cash,Delhi,2024-02-26
+1423,4491,Groceries,23117,9,20,99470,Cash,Chennai,2024-02-27
+1424,4660,Books,15452,8,15,82703,Credit Card,Hyderabad,2024-02-28
+1425,4311,Electronics,33465,7,5,71876,Debit Card,Hyderabad,2024-02-29
+1426,3595,Books,19546,7,5,61747,Cash,Mumbai,2024-03-01
+1427,2004,Clothing,2436,6,10,69601,Net Banking,Mumbai,2024-03-02
+1428,3126,Furniture,9979,5,10,21477,Debit Card,Bengaluru,2024-03-03
+1429,3219,Groceries,32416,4,10,51117,Debit Card,Bengaluru,2024-03-04
+1430,2773,Furniture,33440,3,15,57973,Net Banking,Delhi,2024-03-05
+1431,2876,Books,7621,3,15,87154,UPI,Delhi,2024-03-06
+1432,2991,Groceries,6271,6,20,88677,Net Banking,Delhi,2024-03-07
+1433,4931,Books,23581,4,10,73402,Net Banking,Delhi,2024-03-08
+1434,2046,Clothing,18574,6,0,92672,UPI,Hyderabad,2024-03-09
+1435,4914,Electronics,46860,3,20,16130,UPI,Hyderabad,2024-03-10
+1436,4870,Groceries,44729,4,0,20556,UPI,Bengaluru,2024-03-11
+1437,4983,Clothing,45332,9,15,7882,UPI,Mumbai,2024-03-12
+1438,4703,Clothing,21108,5,20,56239,UPI,Mumbai,2024-03-13
+1439,2268,Groceries,1733,7,20,82185,Net Banking,Chennai,2024-03-14
+1440,2369,Books,12585,2,5,49139,Credit Card,Hyderabad,2024-03-15
+1441,2635,Clothing,43717,5,15,60338,Credit Card,Delhi,2024-03-16
+1442,3129,Furniture,3748,9,15,46541,Cash,Delhi,2024-03-17
+1443,3693,Clothing,48045,3,20,1492,Credit Card,Chennai,2024-03-18
+1444,3682,Books,13240,9,15,72894,Credit Card,Mumbai,2024-03-19
+1445,2656,Books,18021,6,20,68157,Net Banking,Delhi,2024-03-20
+1446,2119,Furniture,14457,4,5,27660,UPI,Mumbai,2024-03-21
+1447,2830,Clothing,46236,7,20,45656,UPI,Chennai,2024-03-22
+1448,3810,Books,3237,8,15,51875,Net Banking,Mumbai,2024-03-23
+1449,3081,Groceries,197,6,15,86942,Credit Card,Mumbai,2024-03-24
+1450,3974,Electronics,11507,5,20,20072,Net Banking,Mumbai,2024-03-25
+1451,3369,Electronics,30675,6,20,4636,Cash,Delhi,2024-03-26
+1452,2740,Electronics,12822,5,20,62368,UPI,Bengaluru,2024-03-27
+1453,2116,Clothing,13024,8,10,82763,Debit Card,Hyderabad,2024-03-28
+1454,3853,Furniture,3850,1,15,32667,Cash,Mumbai,2024-03-29
+1455,4838,Books,27833,7,15,15979,Cash,Mumbai,2024-03-30
+1456,3150,Groceries,8635,2,10,31876,Net Banking,Mumbai,2024-03-31
+1457,3931,Groceries,24587,9,20,5323,Credit Card,Bengaluru,2024-04-01
+1458,3012,Clothing,30751,1,5,70956,UPI,Chennai,2024-04-02
+1459,3664,Electronics,4766,6,20,20085,Debit Card,Delhi,2024-04-03
+1460,3081,Clothing,48877,9,20,17772,Cash,Bengaluru,2024-04-04
+1461,2633,Furniture,17094,1,10,27119,Debit Card,Mumbai,2024-04-05
+1462,2512,Furniture,1827,4,15,75569,Credit Card,Bengaluru,2024-04-06
+1463,4849,Books,34722,4,20,40395,Credit Card,Bengaluru,2024-04-07
+1464,3119,Books,10900,9,15,4220,Debit Card,Bengaluru,2024-04-08
+1465,3141,Furniture,37923,5,0,19767,UPI,Chennai,2024-04-09
+1466,2559,Furniture,43139,5,15,16196,Credit Card,Hyderabad,2024-04-10
+1467,2487,Furniture,18808,6,5,30468,Debit Card,Delhi,2024-04-11
+1468,2896,Clothing,12919,1,5,53864,Cash,Chennai,2024-04-12
+1469,3212,Furniture,9469,1,20,23845,Debit Card,Chennai,2024-04-13
+1470,2703,Groceries,9383,9,15,52067,Debit Card,Hyderabad,2024-04-14
+1471,3470,Electronics,30673,3,20,91729,Net Banking,Chennai,2024-04-15
+1472,2580,Furniture,13271,4,10,62107,Credit Card,Bengaluru,2024-04-16
+1473,4837,Electronics,31033,1,5,19885,UPI,Bengaluru,2024-04-17
+1474,4908,Clothing,5874,9,20,84158,UPI,Mumbai,2024-04-18
+1475,4294,Electronics,6619,8,10,67400,Net Banking,Chennai,2024-04-19
+1476,2153,Clothing,11083,2,20,68744,UPI,Mumbai,2024-04-20
+1477,3679,Groceries,31032,8,15,65925,Debit Card,Delhi,2024-04-21
+1478,2996,Clothing,30898,7,15,79018,Net Banking,Bengaluru,2024-04-22
+1479,4744,Clothing,18233,6,15,83344,Cash,Delhi,2024-04-23
+1480,3243,Books,15039,1,15,33419,Credit Card,Hyderabad,2024-04-24
+1481,3092,Furniture,881,7,0,91197,Credit Card,Bengaluru,2024-04-25
+1482,3008,Furniture,49150,7,10,57696,Credit Card,Delhi,2024-04-26
+1483,4141,Groceries,27724,9,10,79901,Debit Card,Hyderabad,2024-04-27
+1484,3773,Groceries,6923,1,15,995,Cash,Delhi,2024-04-28
+1485,2957,Furniture,18589,2,0,45255,Net Banking,Hyderabad,2024-04-29
+1486,2452,Books,40061,9,15,68184,Net Banking,Hyderabad,2024-04-30
+1487,3227,Furniture,29218,9,0,33824,Credit Card,Bengaluru,2024-05-01
+1488,4959,Books,34981,6,15,79429,Cash,Mumbai,2024-05-02
+1489,4265,Groceries,16380,6,5,2052,Cash,Hyderabad,2024-05-03
+1490,4521,Electronics,22363,4,5,51772,Cash,Hyderabad,2024-05-04
+1491,4479,Groceries,13665,4,20,36353,UPI,Bengaluru,2024-05-05
+1492,4388,Groceries,20454,5,15,33424,UPI,Mumbai,2024-05-06
+1493,2550,Clothing,43051,3,10,74962,Credit Card,Chennai,2024-05-07
+1494,3635,Clothing,25743,1,20,96887,Cash,Chennai,2024-05-08
+1495,3312,Clothing,23748,1,5,24389,Cash,Mumbai,2024-05-09
+1496,3757,Clothing,42071,7,15,55175,Net Banking,Delhi,2024-05-10
+1497,2356,Books,18758,1,20,74091,Net Banking,Bengaluru,2024-05-11
+1498,4070,Furniture,21353,1,15,70690,Credit Card,Mumbai,2024-05-12
+1499,3785,Electronics,48663,3,5,23134,Cash,Chennai,2024-05-13
+1500,4569,Groceries,26490,4,20,32863,Credit Card,Hyderabad,2024-05-14
+1501,3781,Books,23228,4,5,64252,Net Banking,Chennai,2024-05-15
+1502,4849,Electronics,13589,2,0,77504,Net Banking,Hyderabad,2024-05-16
+1503,4809,Books,38414,1,5,56898,UPI,Bengaluru,2024-05-17
+1504,4489,Books,32758,3,15,98958,Credit Card,Hyderabad,2024-05-18
+1505,3631,Groceries,6952,4,10,41218,Credit Card,Mumbai,2024-05-19
+1506,4816,Furniture,29550,3,5,83416,Cash,Hyderabad,2024-05-20
+1507,3015,Clothing,2651,8,10,27370,Cash,Delhi,2024-05-21
+1508,3348,Furniture,6511,1,0,37894,UPI,Mumbai,2024-05-22
+1509,2515,Groceries,49259,2,20,52557,Debit Card,Bengaluru,2024-05-23
+1510,4839,Groceries,33343,7,20,80295,Debit Card,Mumbai,2024-05-24
+1511,2335,Groceries,21900,4,10,80909,Debit Card,Delhi,2024-05-25
+1512,3782,Electronics,10503,8,20,13516,Credit Card,Bengaluru,2024-05-26
+1513,4305,Furniture,7339,3,5,42637,Credit Card,Chennai,2024-05-27
+1514,2496,Furniture,6810,6,10,653,Net Banking,Delhi,2024-05-28
+1515,2895,Books,21484,9,15,8353,Credit Card,Bengaluru,2024-05-29
+1516,4207,Books,21138,1,5,12879,Credit Card,Hyderabad,2024-05-30
+1517,2851,Books,40946,1,5,16292,Credit Card,Mumbai,2024-05-31
+1518,3687,Groceries,22547,8,5,38867,UPI,Bengaluru,2024-06-01
+1519,3931,Furniture,2385,3,15,18600,Credit Card,Mumbai,2024-06-02
+1520,4737,Groceries,38091,5,0,63956,Cash,Hyderabad,2024-06-03
+1521,4427,Electronics,13621,1,20,11549,Cash,Bengaluru,2024-06-04
+1522,3568,Books,47757,5,10,1286,Net Banking,Chennai,2024-06-05
+1523,2956,Groceries,7071,6,0,70404,UPI,Delhi,2024-06-06
+1524,4738,Groceries,29239,8,10,31199,Cash,Bengaluru,2024-06-07
+1525,3636,Electronics,20009,3,20,48191,UPI,Hyderabad,2024-06-08
+1526,3291,Clothing,11631,3,15,37540,UPI,Bengaluru,2024-06-09
+1527,3440,Furniture,14821,9,5,93490,Net Banking,Mumbai,2024-06-10
+1528,3191,Clothing,19306,4,5,58486,UPI,Bengaluru,2024-06-11
+1529,3066,Books,37811,4,15,39262,Credit Card,Chennai,2024-06-12
+1530,2284,Groceries,6630,7,0,24100,UPI,Bengaluru,2024-06-13
+1531,4444,Electronics,11216,2,0,95274,Net Banking,Delhi,2024-06-14
+1532,2011,Electronics,358,8,10,91277,Net Banking,Bengaluru,2024-06-15
+1533,3630,Furniture,382,6,15,20310,Net Banking,Mumbai,2024-06-16
+1534,4546,Clothing,14037,3,0,86203,Cash,Bengaluru,2024-06-17
+1535,2753,Furniture,1998,9,15,87847,Credit Card,Chennai,2024-06-18
+1536,4082,Groceries,4235,5,20,57704,Cash,Hyderabad,2024-06-19
+1537,4774,Furniture,6729,8,5,20585,Debit Card,Bengaluru,2024-06-20
+1538,4896,Electronics,44036,7,5,47354,Credit Card,Bengaluru,2024-06-21
+1539,2089,Electronics,19684,8,5,75297,UPI,Delhi,2024-06-22
+1540,2775,Books,23651,7,15,84769,Net Banking,Chennai,2024-06-23
+1541,4652,Books,33480,3,15,40279,Debit Card,Hyderabad,2024-06-24
+1542,3625,Groceries,47071,2,10,56707,Credit Card,Mumbai,2024-06-25
+1543,2417,Clothing,17171,7,5,95115,Cash,Bengaluru,2024-06-26
+1544,2114,Furniture,20174,3,10,34480,Net Banking,Hyderabad,2024-06-27
+1545,2616,Groceries,25288,3,5,56617,Cash,Mumbai,2024-06-28
+1546,2825,Books,2407,2,10,14641,Credit Card,Chennai,2024-06-29
+1547,3649,Furniture,40001,4,10,9844,Credit Card,Chennai,2024-06-30
+1548,3516,Books,11305,8,20,16396,Debit Card,Hyderabad,2024-07-01
+1549,2412,Furniture,6006,1,10,89853,UPI,Mumbai,2024-07-02
+1550,2728,Clothing,2691,1,15,30313,Cash,Chennai,2024-07-03
+1551,4808,Groceries,15249,5,10,84931,Debit Card,Hyderabad,2024-07-04
+1552,2675,Furniture,45018,5,5,66179,Net Banking,Chennai,2024-07-05
+1553,3892,Electronics,40051,1,10,11181,UPI,Chennai,2024-07-06
+1554,4504,Electronics,25250,6,0,73403,Debit Card,Chennai,2024-07-07
+1555,4967,Furniture,31952,1,5,3728,Cash,Delhi,2024-07-08
+1556,4239,Furniture,42970,5,0,5082,Credit Card,Mumbai,2024-07-09
+1557,4786,Furniture,49921,9,5,79183,Net Banking,Hyderabad,2024-07-10
+1558,3122,Electronics,1383,5,15,11897,Cash,Hyderabad,2024-07-11
+1559,3571,Electronics,33791,6,15,39299,UPI,Mumbai,2024-07-12
+1560,2977,Furniture,1225,8,15,37511,UPI,Mumbai,2024-07-13
+1561,3008,Books,1629,1,0,79683,Credit Card,Mumbai,2024-07-14
+1562,4143,Books,26270,2,20,93754,Credit Card,Mumbai,2024-07-15
+1563,3687,Clothing,8538,9,5,44764,Net Banking,Bengaluru,2024-07-16
+1564,4710,Groceries,20195,3,15,42817,Net Banking,Hyderabad,2024-07-17
+1565,2036,Books,16254,6,5,48414,Credit Card,Bengaluru,2024-07-18
+1566,3548,Electronics,8104,5,0,85133,Credit Card,Chennai,2024-07-19
+1567,4326,Books,9852,2,20,45754,UPI,Chennai,2024-07-20
+1568,4264,Clothing,43460,7,0,40596,Credit Card,Hyderabad,2024-07-21
+1569,4914,Clothing,26919,4,5,54285,Debit Card,Chennai,2024-07-22
+1570,2872,Groceries,36732,1,20,52844,Cash,Mumbai,2024-07-23
+1571,3821,Books,26615,4,20,83143,Credit Card,Bengaluru,2024-07-24
+1572,3296,Electronics,24317,6,0,69046,Net Banking,Mumbai,2024-07-25
+1573,4109,Electronics,23272,7,15,71591,Debit Card,Chennai,2024-07-26
+1574,2595,Furniture,33094,7,5,66103,Net Banking,Bengaluru,2024-07-27
+1575,3903,Electronics,15136,7,10,28912,Debit Card,Mumbai,2024-07-28
+1576,2728,Groceries,11839,3,10,52158,Credit Card,Hyderabad,2024-07-29
+1577,3365,Groceries,32320,6,0,50049,Cash,Mumbai,2024-07-30
+1578,2396,Electronics,49516,8,5,12049,Net Banking,Chennai,2024-07-31
+1579,2698,Electronics,9687,4,5,71716,Debit Card,Bengaluru,2024-08-01
+1580,4224,Furniture,44617,8,0,26239,UPI,Hyderabad,2024-08-02
+1581,3635,Electronics,30229,2,5,21709,Credit Card,Bengaluru,2024-08-03
+1582,2395,Furniture,745,9,15,88468,Cash,Hyderabad,2024-08-04
+1583,4492,Furniture,31030,9,0,15616,Credit Card,Bengaluru,2024-08-05
+1584,2075,Electronics,16399,8,15,20545,UPI,Chennai,2024-08-06
+1585,2264,Clothing,30190,1,5,26827,Cash,Hyderabad,2024-08-07
+1586,4502,Clothing,22053,2,0,36209,UPI,Delhi,2024-08-08
+1587,3819,Furniture,46543,6,5,44117,Credit Card,Bengaluru,2024-08-09
+1588,2717,Electronics,26575,5,0,60639,Debit Card,Bengaluru,2024-08-10
+1589,4782,Clothing,18988,9,5,27405,Credit Card,Mumbai,2024-08-11
+1590,2850,Electronics,43832,5,15,64648,Credit Card,Hyderabad,2024-08-12
+1591,3390,Electronics,16187,2,15,73103,Credit Card,Delhi,2024-08-13
+1592,2143,Electronics,46405,4,5,98595,Net Banking,Chennai,2024-08-14
+1593,2884,Books,46137,9,0,43419,UPI,Mumbai,2024-08-15
+1594,2395,Electronics,9446,1,10,84021,UPI,Delhi,2024-08-16
+1595,4995,Books,687,1,15,93405,UPI,Hyderabad,2024-08-17
+1596,4938,Furniture,12863,7,15,83900,Net Banking,Delhi,2024-08-18
+1597,3492,Clothing,42045,3,10,88650,Debit Card,Bengaluru,2024-08-19
+1598,3167,Clothing,4179,2,5,58946,Credit Card,Bengaluru,2024-08-20
+1599,4616,Clothing,36216,9,0,52928,Debit Card,Mumbai,2024-08-21
+1600,3062,Clothing,20315,3,5,48394,Net Banking,Hyderabad,2024-08-22
+1601,4156,Clothing,25917,2,20,81649,UPI,Hyderabad,2024-08-23
+1602,3065,Clothing,24865,8,15,6947,Credit Card,Delhi,2024-08-24
+1603,3209,Clothing,30212,6,20,5999,Cash,Mumbai,2024-08-25
+1604,4982,Furniture,25656,6,15,39541,Cash,Hyderabad,2024-08-26
+1605,4445,Electronics,18199,7,15,31815,Debit Card,Bengaluru,2024-08-27
+1606,2633,Groceries,43653,7,20,1799,UPI,Delhi,2024-08-28
+1607,3156,Books,45196,6,20,5494,Cash,Chennai,2024-08-29
+1608,3238,Groceries,6550,4,5,95914,Debit Card,Bengaluru,2024-08-30
+1609,2732,Groceries,13330,9,20,81663,Net Banking,Mumbai,2024-08-31
+1610,2234,Electronics,29109,6,5,7989,Debit Card,Hyderabad,2024-09-01
+1611,4705,Electronics,5533,4,5,92147,Debit Card,Bengaluru,2024-09-02
+1612,2750,Electronics,33966,3,5,32855,Debit Card,Chennai,2024-09-03
+1613,4635,Clothing,39964,4,15,74305,Credit Card,Chennai,2024-09-04
+1614,2953,Furniture,18810,3,15,68867,Debit Card,Mumbai,2024-09-05
+1615,4539,Clothing,11539,2,20,77855,Debit Card,Bengaluru,2024-09-06
+1616,4960,Furniture,41955,5,15,90849,Credit Card,Delhi,2024-09-07
+1617,3542,Furniture,16121,2,20,87673,Credit Card,Bengaluru,2024-09-08
+1618,3197,Groceries,6516,6,15,2496,Net Banking,Chennai,2024-09-09
+1619,3676,Groceries,7080,3,0,44887,UPI,Mumbai,2024-09-10
+1620,3191,Furniture,18158,6,0,3589,Cash,Mumbai,2024-09-11
+1621,4217,Furniture,11201,9,20,99327,Cash,Delhi,2024-09-12
+1622,3416,Clothing,40818,1,15,21159,Debit Card,Mumbai,2024-09-13
+1623,4993,Clothing,32702,6,15,45678,Net Banking,Mumbai,2024-09-14
+1624,4842,Groceries,9222,9,5,96465,Debit Card,Mumbai,2024-09-15
+1625,4681,Electronics,12676,4,10,81768,Cash,Mumbai,2024-09-16
+1626,3217,Furniture,27616,2,20,85542,Credit Card,Mumbai,2024-09-17
+1627,3540,Clothing,22533,4,10,71226,UPI,Chennai,2024-09-18
+1628,4076,Groceries,1189,1,10,70611,Net Banking,Bengaluru,2024-09-19
+1629,3445,Clothing,37446,3,20,35065,Credit Card,Hyderabad,2024-09-20
+1630,4386,Furniture,9227,9,15,89742,UPI,Mumbai,2024-09-21
+1631,3519,Furniture,10587,5,20,23384,Net Banking,Hyderabad,2024-09-22
+1632,3388,Books,255,6,10,17699,Net Banking,Hyderabad,2024-09-23
+1633,3856,Electronics,2058,3,15,60538,Cash,Chennai,2024-09-24
+1634,3365,Books,10793,5,0,58286,Credit Card,Mumbai,2024-09-25
+1635,2499,Groceries,39212,8,20,49794,Net Banking,Hyderabad,2024-09-26
+1636,3680,Clothing,38647,6,20,78515,Net Banking,Mumbai,2024-09-27
+1637,2510,Groceries,28895,4,15,34678,UPI,Delhi,2024-09-28
+1638,2216,Furniture,21547,2,0,13165,Cash,Delhi,2024-09-29
+1639,3324,Books,36698,9,0,1034,Debit Card,Delhi,2024-09-30
+1640,3155,Books,41914,1,15,92328,Cash,Hyderabad,2024-10-01
+1641,3827,Books,25315,1,5,36632,Debit Card,Delhi,2024-10-02
+1642,3810,Groceries,9894,4,20,36610,Credit Card,Chennai,2024-10-03
+1643,4492,Furniture,33309,7,20,59254,Credit Card,Chennai,2024-10-04
+1644,4923,Clothing,22524,1,10,64080,Net Banking,Hyderabad,2024-10-05
+1645,3205,Clothing,47346,9,15,22969,Credit Card,Mumbai,2024-10-06
+1646,4214,Groceries,37496,4,10,64516,Net Banking,Bengaluru,2024-10-07
+1647,2090,Books,6470,3,10,46733,Cash,Mumbai,2024-10-08
+1648,2713,Electronics,9628,1,0,67208,Credit Card,Mumbai,2024-10-09
+1649,3881,Groceries,28376,4,20,58732,Cash,Mumbai,2024-10-10
+1650,2038,Groceries,44433,9,10,93950,Cash,Mumbai,2024-10-11
+1651,2172,Furniture,8279,6,0,86937,Credit Card,Bengaluru,2024-10-12
+1652,2652,Clothing,48881,6,15,34909,Cash,Delhi,2024-10-13
+1653,2753,Groceries,16943,1,10,19824,Credit Card,Mumbai,2024-10-14
+1654,3243,Groceries,24052,2,20,9238,Credit Card,Chennai,2024-10-15
+1655,3081,Books,33260,6,10,24554,Credit Card,Hyderabad,2024-10-16
+1656,3683,Books,44998,2,15,30209,Debit Card,Hyderabad,2024-10-17
+1657,4523,Electronics,29616,3,10,86143,Cash,Chennai,2024-10-18
+1658,2455,Furniture,10549,4,20,863,UPI,Mumbai,2024-10-19
+1659,2828,Electronics,21225,5,0,10858,Credit Card,Bengaluru,2024-10-20
+1660,2894,Books,7518,9,20,3740,Cash,Delhi,2024-10-21
+1661,3384,Clothing,22846,4,0,72701,Net Banking,Hyderabad,2024-10-22
+1662,3958,Books,2554,9,5,46189,Credit Card,Delhi,2024-10-23
+1663,4434,Furniture,17861,3,20,2436,Credit Card,Bengaluru,2024-10-24
+1664,3996,Books,15323,8,20,91574,UPI,Hyderabad,2024-10-25
+1665,4395,Furniture,6801,1,15,44465,Debit Card,Delhi,2024-10-26
+1666,2189,Furniture,2697,9,10,78034,Debit Card,Bengaluru,2024-10-27
+1667,2504,Furniture,241,9,0,1382,Credit Card,Delhi,2024-10-28
+1668,3214,Furniture,2759,2,0,20724,Cash,Mumbai,2024-10-29
+1669,3531,Furniture,21080,4,15,31325,Net Banking,Bengaluru,2024-10-30
+1670,2823,Clothing,9131,8,15,71240,Net Banking,Delhi,2024-10-31
+1671,2928,Electronics,15137,7,10,29385,Cash,Mumbai,2024-11-01
+1672,2933,Groceries,46838,1,10,40556,Credit Card,Mumbai,2024-11-02
+1673,3140,Electronics,38529,5,20,3703,Net Banking,Bengaluru,2024-11-03
+1674,2133,Furniture,6242,7,5,60741,Debit Card,Chennai,2024-11-04
+1675,4105,Clothing,12209,4,10,2744,Cash,Hyderabad,2024-11-05
+1676,2684,Books,22110,1,15,98822,UPI,Bengaluru,2024-11-06
+1677,4719,Clothing,8887,9,10,69119,Credit Card,Mumbai,2024-11-07
+1678,4220,Furniture,42964,5,0,22084,Cash,Mumbai,2024-11-08
+1679,3852,Clothing,8572,2,5,9021,Net Banking,Bengaluru,2024-11-09
+1680,2814,Clothing,49675,8,20,50517,Credit Card,Chennai,2024-11-10
+1681,3172,Furniture,23483,2,0,34041,Debit Card,Hyderabad,2024-11-11
+1682,2079,Clothing,4349,3,0,29563,Credit Card,Delhi,2024-11-12
+1683,4933,Groceries,47817,1,5,70768,Credit Card,Bengaluru,2024-11-13
+1684,2202,Groceries,34618,2,20,65452,Debit Card,Hyderabad,2024-11-14
+1685,4811,Clothing,18451,7,15,93554,Debit Card,Hyderabad,2024-11-15
+1686,3252,Books,4188,2,20,40063,Credit Card,Mumbai,2024-11-16
+1687,3699,Furniture,15382,6,10,40252,Debit Card,Delhi,2024-11-17
+1688,3250,Groceries,19430,3,0,95733,Cash,Bengaluru,2024-11-18
+1689,3682,Books,42509,4,10,3067,Debit Card,Mumbai,2024-11-19
+1690,3555,Clothing,21878,8,15,16621,Debit Card,Mumbai,2024-11-20
+1691,4094,Books,24364,3,10,2174,Credit Card,Chennai,2024-11-21
+1692,3256,Electronics,5175,6,20,76911,Cash,Hyderabad,2024-11-22
+1693,3549,Groceries,10512,1,10,66775,UPI,Bengaluru,2024-11-23
+1694,3166,Clothing,48554,7,15,67581,UPI,Bengaluru,2024-11-24
+1695,3396,Furniture,28465,8,15,29640,Net Banking,Bengaluru,2024-11-25
+1696,4703,Clothing,7330,8,15,9827,Debit Card,Mumbai,2024-11-26
+1697,2470,Furniture,48300,3,20,71163,Debit Card,Chennai,2024-11-27
+1698,3035,Clothing,11102,1,15,23831,Cash,Delhi,2024-11-28
+1699,3353,Books,14047,9,0,23504,UPI,Mumbai,2024-11-29
+1700,4783,Books,13786,6,15,10992,Net Banking,Delhi,2024-11-30
+1701,4831,Books,29404,9,10,55297,Cash,Chennai,2024-12-01
+1702,2967,Electronics,13174,7,10,58595,Debit Card,Hyderabad,2024-12-02
+1703,2357,Furniture,4593,1,10,14249,UPI,Bengaluru,2024-12-03
+1704,2667,Books,34328,1,20,63717,Net Banking,Delhi,2024-12-04
+1705,2372,Electronics,14240,6,10,89544,Credit Card,Mumbai,2024-12-05
+1706,3031,Furniture,31755,5,20,9545,UPI,Delhi,2024-12-06
+1707,3145,Clothing,43572,9,20,20616,Net Banking,Hyderabad,2024-12-07
+1708,3371,Electronics,49537,2,15,19167,Cash,Bengaluru,2024-12-08
+1709,4723,Groceries,49516,8,0,75557,Credit Card,Delhi,2024-12-09
+1710,2089,Electronics,6916,5,15,74705,Net Banking,Hyderabad,2024-12-10
+1711,4745,Electronics,11739,2,15,27802,Net Banking,Mumbai,2024-12-11
+1712,2539,Furniture,47292,6,20,11783,Debit Card,Chennai,2024-12-12
+1713,4779,Clothing,46833,8,20,31435,UPI,Mumbai,2024-12-13
+1714,2868,Groceries,29592,4,10,73034,Debit Card,Bengaluru,2024-12-14
+1715,2040,Books,11340,2,10,94842,Credit Card,Mumbai,2024-12-15
+1716,2739,Books,32798,5,15,32124,Net Banking,Mumbai,2024-12-16
+1717,3946,Electronics,27057,2,5,13940,Debit Card,Mumbai,2024-12-17
+1718,4549,Furniture,32908,2,5,47001,UPI,Mumbai,2024-12-18
+1719,3224,Furniture,5927,6,10,87833,Credit Card,Bengaluru,2024-12-19
+1720,2928,Books,32862,9,5,1769,Cash,Hyderabad,2024-12-20
+1721,4036,Groceries,8359,4,10,8368,Debit Card,Delhi,2024-12-21
+1722,4508,Clothing,14949,6,20,30751,Credit Card,Chennai,2024-12-22
+1723,4779,Groceries,16332,7,15,78409,Cash,Delhi,2024-12-23
+1724,4799,Clothing,40672,6,0,85023,Debit Card,Delhi,2024-12-24
+1725,2924,Books,24273,8,15,39229,Credit Card,Chennai,2024-12-25
+1726,4956,Clothing,5474,4,10,16234,Credit Card,Bengaluru,2024-12-26
+1727,3581,Furniture,21274,1,10,42929,Debit Card,Chennai,2024-12-27
+1728,2389,Electronics,23667,7,15,41837,Credit Card,Bengaluru,2024-12-28
+1729,3617,Electronics,35392,3,10,40825,Net Banking,Delhi,2024-12-29
+1730,4930,Books,9377,6,5,84100,Debit Card,Bengaluru,2024-12-30
+1731,2255,Furniture,31700,2,5,63014,Credit Card,Hyderabad,2024-12-31
+1732,2708,Groceries,9985,9,10,8933,Cash,Chennai,2025-01-01
+1733,3838,Furniture,878,1,10,9611,Cash,Hyderabad,2025-01-02
+1734,3944,Electronics,29265,6,5,64253,Net Banking,Delhi,2025-01-03
+1735,4497,Electronics,1592,6,10,81083,Debit Card,Chennai,2025-01-04
+1736,2009,Furniture,30562,5,10,74120,Credit Card,Delhi,2025-01-05
+1737,4871,Furniture,49912,5,15,22251,Credit Card,Hyderabad,2025-01-06
+1738,2797,Electronics,13715,1,0,16953,Cash,Delhi,2025-01-07
+1739,2876,Groceries,45000,5,5,86344,Net Banking,Chennai,2025-01-08
+1740,3028,Books,43046,2,15,39468,Cash,Chennai,2025-01-09
+1741,3015,Books,7951,7,0,30577,Cash,Delhi,2025-01-10
+1742,3824,Furniture,16388,3,10,35275,Net Banking,Chennai,2025-01-11
+1743,2373,Books,7256,4,10,58644,Debit Card,Chennai,2025-01-12
+1744,4193,Electronics,2144,3,15,49070,Credit Card,Delhi,2025-01-13
+1745,2223,Electronics,7468,3,10,46597,Debit Card,Hyderabad,2025-01-14
+1746,3262,Furniture,20000,4,20,25003,UPI,Chennai,2025-01-15
+1747,4224,Furniture,30700,5,15,3279,UPI,Chennai,2025-01-16
+1748,3802,Furniture,46503,1,0,87340,UPI,Chennai,2025-01-17
+1749,2852,Groceries,25734,4,15,1255,Net Banking,Chennai,2025-01-18
+1750,2062,Books,9268,8,5,39763,Cash,Delhi,2025-01-19
+1751,3240,Furniture,21061,7,15,55587,Debit Card,Hyderabad,2025-01-20
+1752,4874,Clothing,49979,9,10,42781,Credit Card,Hyderabad,2025-01-21
+1753,4842,Clothing,44196,5,10,51982,UPI,Bengaluru,2025-01-22
+1754,2688,Electronics,46187,4,20,55357,Debit Card,Chennai,2025-01-23
+1755,3484,Books,23952,8,20,17900,UPI,Chennai,2025-01-24
+1756,3633,Furniture,33210,9,20,40615,UPI,Bengaluru,2025-01-25
+1757,4152,Clothing,32274,7,0,14749,Credit Card,Hyderabad,2025-01-26
+1758,2510,Books,34315,7,20,47325,Net Banking,Mumbai,2025-01-27
+1759,2384,Electronics,27055,5,0,25100,Cash,Mumbai,2025-01-28
+1760,2404,Groceries,6681,4,20,38206,Net Banking,Hyderabad,2025-01-29
+1761,4870,Books,44719,1,0,19722,Debit Card,Chennai,2025-01-30
+1762,2517,Books,6417,7,15,99541,Net Banking,Mumbai,2025-01-31
+1763,2475,Groceries,49778,1,15,41639,Debit Card,Delhi,2025-02-01
+1764,4000,Books,42956,1,10,41802,Debit Card,Delhi,2025-02-02
+1765,4756,Electronics,45814,5,0,95184,Cash,Bengaluru,2025-02-03
+1766,3668,Electronics,26749,9,5,88338,Credit Card,Hyderabad,2025-02-04
+1767,3893,Groceries,23232,6,10,68659,Cash,Hyderabad,2025-02-05
+1768,4818,Furniture,16889,3,15,9146,Net Banking,Mumbai,2025-02-06
+1769,3460,Clothing,14667,3,0,14043,Debit Card,Chennai,2025-02-07
+1770,4724,Furniture,14968,7,20,94996,UPI,Hyderabad,2025-02-08
+1771,2713,Books,24470,6,5,23285,UPI,Mumbai,2025-02-09
+1772,2082,Clothing,42633,9,15,78853,Debit Card,Mumbai,2025-02-10
+1773,3168,Groceries,30583,6,10,31906,Cash,Hyderabad,2025-02-11
+1774,4504,Groceries,12566,5,0,89492,Credit Card,Mumbai,2025-02-12
+1775,3901,Clothing,28903,7,5,51928,Cash,Bengaluru,2025-02-13
+1776,4048,Electronics,18330,1,0,24277,Debit Card,Bengaluru,2025-02-14
+1777,2050,Clothing,17962,7,20,58439,Debit Card,Hyderabad,2025-02-15
+1778,2684,Books,43455,3,10,53526,Credit Card,Chennai,2025-02-16
+1779,2716,Electronics,31359,9,0,86950,Net Banking,Bengaluru,2025-02-17
+1780,3469,Groceries,33639,6,15,30053,Net Banking,Bengaluru,2025-02-18
+1781,2448,Clothing,22009,9,10,24048,Credit Card,Hyderabad,2025-02-19
+1782,2880,Furniture,30895,5,15,63721,Net Banking,Delhi,2025-02-20
+1783,2487,Furniture,49168,7,0,37765,UPI,Mumbai,2025-02-21
+1784,3823,Books,8870,4,10,41201,Net Banking,Bengaluru,2025-02-22
+1785,4081,Furniture,11193,7,15,51787,Net Banking,Delhi,2025-02-23
+1786,4142,Clothing,46671,1,20,7227,Net Banking,Chennai,2025-02-24
+1787,3574,Clothing,293,7,20,51217,UPI,Delhi,2025-02-25
+1788,4201,Furniture,34875,8,0,32927,Net Banking,Hyderabad,2025-02-26
+1789,2249,Clothing,17669,5,10,17192,UPI,Chennai,2025-02-27
+1790,2673,Books,11290,2,5,32125,Credit Card,Chennai,2025-02-28
+1791,2437,Electronics,42852,5,10,25418,Cash,Delhi,2025-03-01
+1792,4165,Books,32427,6,20,41636,Credit Card,Hyderabad,2025-03-02
+1793,2770,Books,42170,2,15,52909,Cash,Bengaluru,2025-03-03
+1794,2267,Clothing,20489,6,5,16077,Credit Card,Delhi,2025-03-04
+1795,3984,Electronics,40297,6,0,85655,Cash,Bengaluru,2025-03-05
+1796,3077,Clothing,2361,1,5,99746,Cash,Delhi,2025-03-06
+1797,2235,Groceries,28469,1,0,82231,Debit Card,Bengaluru,2025-03-07
+1798,2388,Clothing,26612,3,5,28189,Cash,Delhi,2025-03-08
+1799,2762,Clothing,6816,3,0,11654,Cash,Chennai,2025-03-09
+1800,3848,Clothing,21359,4,0,95448,Debit Card,Mumbai,2025-03-10
+1801,4448,Electronics,29033,2,5,21841,Net Banking,Chennai,2025-03-11
+1802,2623,Clothing,41789,9,5,98054,Net Banking,Bengaluru,2025-03-12
+1803,4814,Electronics,4478,7,0,75181,Debit Card,Hyderabad,2025-03-13
+1804,4966,Furniture,40683,7,20,46830,UPI,Chennai,2025-03-14
+1805,3252,Groceries,46646,6,5,88259,Cash,Mumbai,2025-03-15
+1806,4900,Electronics,19935,3,10,68916,Cash,Bengaluru,2025-03-16
+1807,2577,Furniture,29133,6,15,87307,Debit Card,Chennai,2025-03-17
+1808,4122,Electronics,24100,8,0,33813,Debit Card,Delhi,2025-03-18
+1809,2434,Electronics,45596,8,0,47400,UPI,Hyderabad,2025-03-19
+1810,4150,Groceries,10432,9,15,79340,Net Banking,Bengaluru,2025-03-20
+1811,2763,Books,42704,1,20,35195,Credit Card,Chennai,2025-03-21
+1812,4785,Books,2900,1,15,30725,Net Banking,Bengaluru,2025-03-22
+1813,4853,Electronics,29638,3,5,86572,Cash,Delhi,2025-03-23
+1814,3329,Clothing,30219,3,15,96867,Debit Card,Mumbai,2025-03-24
+1815,4145,Furniture,8433,8,0,49656,UPI,Chennai,2025-03-25
+1816,4845,Clothing,5510,1,15,77709,Net Banking,Bengaluru,2025-03-26
+1817,3358,Clothing,17939,2,10,87953,UPI,Bengaluru,2025-03-27
+1818,4906,Electronics,30619,2,5,28329,Net Banking,Bengaluru,2025-03-28
+1819,4482,Electronics,5908,3,15,81408,Cash,Mumbai,2025-03-29
+1820,2446,Electronics,6896,6,0,26438,Credit Card,Bengaluru,2025-03-30
+1821,4017,Electronics,21280,1,5,59664,UPI,Hyderabad,2025-03-31
+1822,3331,Books,43156,2,0,55030,UPI,Hyderabad,2025-04-01
+1823,2248,Electronics,17809,1,20,68699,Credit Card,Bengaluru,2025-04-02
+1824,2165,Books,17643,5,10,60782,UPI,Hyderabad,2025-04-03
+1825,3358,Books,37518,7,20,48301,UPI,Chennai,2025-04-04
+1826,3019,Electronics,29175,8,10,9965,Net Banking,Hyderabad,2025-04-05
+1827,2541,Groceries,37855,1,15,3826,Net Banking,Bengaluru,2025-04-06
+1828,2758,Furniture,48068,7,5,4159,Credit Card,Delhi,2025-04-07
+1829,4128,Clothing,37565,5,15,60789,Cash,Chennai,2025-04-08
+1830,4180,Books,30602,1,10,28094,UPI,Mumbai,2025-04-09
+1831,2796,Furniture,16824,3,10,5263,Cash,Bengaluru,2025-04-10
+1832,4947,Groceries,3928,7,10,89157,Credit Card,Mumbai,2025-04-11
+1833,2137,Clothing,17187,1,0,11328,Credit Card,Delhi,2025-04-12
+1834,4231,Clothing,12705,7,5,48088,Net Banking,Mumbai,2025-04-13
+1835,3353,Books,31437,5,15,11721,UPI,Bengaluru,2025-04-14
+1836,4832,Electronics,5582,1,15,11711,Debit Card,Bengaluru,2025-04-15
+1837,3875,Groceries,27105,1,20,14069,Credit Card,Delhi,2025-04-16
+1838,2068,Books,22860,1,10,97394,UPI,Bengaluru,2025-04-17
+1839,4593,Groceries,5563,9,10,38360,Cash,Delhi,2025-04-18
+1840,4100,Electronics,46728,3,10,72058,Net Banking,Delhi,2025-04-19
+1841,3473,Electronics,5012,5,15,45837,Cash,Bengaluru,2025-04-20
+1842,2204,Books,4748,9,20,52811,Credit Card,Hyderabad,2025-04-21
+1843,4173,Electronics,33723,6,0,14015,Credit Card,Delhi,2025-04-22
+1844,2042,Furniture,35734,9,5,72195,Cash,Bengaluru,2025-04-23
+1845,3906,Clothing,44702,8,0,87727,Credit Card,Hyderabad,2025-04-24
+1846,4158,Books,49162,8,15,25404,UPI,Delhi,2025-04-25
+1847,2760,Groceries,49434,1,10,60435,Credit Card,Hyderabad,2025-04-26
+1848,4895,Furniture,3212,9,5,44290,Net Banking,Chennai,2025-04-27
+1849,4142,Books,22154,6,15,69080,UPI,Chennai,2025-04-28
+1850,3994,Electronics,4592,9,15,75648,Debit Card,Hyderabad,2025-04-29
+1851,3935,Electronics,22307,3,15,6136,Credit Card,Delhi,2025-04-30
+1852,2899,Electronics,15214,3,5,77629,Credit Card,Bengaluru,2025-05-01
+1853,2359,Electronics,34385,6,5,3392,Net Banking,Mumbai,2025-05-02
+1854,4947,Groceries,16118,9,20,22172,Net Banking,Bengaluru,2025-05-03
+1855,3719,Furniture,21486,7,20,6312,Cash,Mumbai,2025-05-04
+1856,2280,Clothing,17840,3,0,97121,Cash,Mumbai,2025-05-05
+1857,3887,Groceries,44299,3,5,1154,Cash,Delhi,2025-05-06
+1858,2666,Groceries,8310,2,5,55133,Net Banking,Hyderabad,2025-05-07
+1859,2092,Clothing,44463,9,5,17643,Cash,Bengaluru,2025-05-08
+1860,2671,Clothing,45739,3,20,56434,Cash,Hyderabad,2025-05-09
+1861,3969,Electronics,12843,5,15,67834,Debit Card,Chennai,2025-05-10
+1862,2060,Groceries,42192,9,10,29587,Cash,Delhi,2025-05-11
+1863,4681,Books,44399,8,20,12118,Credit Card,Delhi,2025-05-12
+1864,3028,Clothing,6688,2,5,8946,Net Banking,Chennai,2025-05-13
+1865,3489,Clothing,3411,3,20,87682,UPI,Bengaluru,2025-05-14
+1866,2603,Furniture,22532,2,0,49367,Debit Card,Chennai,2025-05-15
+1867,2681,Books,33855,8,5,51528,Net Banking,Bengaluru,2025-05-16
+1868,4581,Books,3421,6,0,60601,Net Banking,Mumbai,2025-05-17
+1869,3428,Clothing,15912,6,5,27700,Credit Card,Delhi,2025-05-18
+1870,4885,Electronics,37483,9,20,95607,Cash,Bengaluru,2025-05-19
+1871,4692,Furniture,48380,8,15,88574,Credit Card,Hyderabad,2025-05-20
+1872,4280,Books,13246,4,10,61965,Cash,Hyderabad,2025-05-21
+1873,2523,Clothing,13754,4,0,86936,Cash,Delhi,2025-05-22
+1874,4393,Books,35920,9,20,88392,Net Banking,Chennai,2025-05-23
+1875,4593,Furniture,826,1,15,89059,Cash,Chennai,2025-05-24
+1876,3968,Furniture,3860,2,20,39648,Debit Card,Bengaluru,2025-05-25
+1877,3101,Groceries,22290,2,0,83428,Debit Card,Chennai,2025-05-26
+1878,3753,Clothing,1975,6,10,21198,Debit Card,Delhi,2025-05-27
+1879,3836,Furniture,23477,4,20,42970,Net Banking,Bengaluru,2025-05-28
+1880,4841,Groceries,46837,3,5,92571,Credit Card,Mumbai,2025-05-29
+1881,4296,Groceries,4133,3,15,52160,UPI,Chennai,2025-05-30
+1882,4094,Books,38311,3,20,54410,Cash,Chennai,2025-05-31
+1883,3144,Books,17473,6,15,35950,UPI,Bengaluru,2025-06-01
+1884,4261,Groceries,3844,8,5,56963,Credit Card,Hyderabad,2025-06-02
+1885,4286,Books,25095,7,10,34257,Credit Card,Chennai,2025-06-03
+1886,3079,Furniture,17077,4,10,78512,Net Banking,Delhi,2025-06-04
+1887,4397,Electronics,32502,4,5,70747,Debit Card,Chennai,2025-06-05
+1888,2106,Furniture,34642,2,15,72515,Debit Card,Mumbai,2025-06-06
+1889,4878,Groceries,10751,1,20,31890,Credit Card,Chennai,2025-06-07
+1890,2047,Groceries,33803,9,5,56616,Net Banking,Hyderabad,2025-06-08
+1891,2336,Furniture,13495,2,0,13661,Net Banking,Chennai,2025-06-09
+1892,3049,Books,29908,8,15,32652,Cash,Bengaluru,2025-06-10
+1893,4851,Books,36676,9,10,80671,Debit Card,Chennai,2025-06-11
+1894,3280,Groceries,16815,4,5,96333,Credit Card,Hyderabad,2025-06-12
+1895,4055,Clothing,44509,8,10,21336,UPI,Bengaluru,2025-06-13
+1896,2624,Books,24406,9,15,90867,Debit Card,Delhi,2025-06-14
+1897,3890,Furniture,19186,5,10,67043,Cash,Bengaluru,2025-06-15
+1898,3276,Books,14476,7,5,56148,Net Banking,Mumbai,2025-06-16
+1899,3715,Furniture,5989,4,15,26831,Credit Card,Bengaluru,2025-06-17
+1900,4766,Groceries,37922,1,0,11263,Debit Card,Delhi,2025-06-18
+1901,2302,Books,36736,3,5,69944,UPI,Chennai,2025-06-19
+1902,2638,Furniture,20684,5,20,93609,Cash,Bengaluru,2025-06-20
+1903,2055,Groceries,49453,3,5,19687,Cash,Bengaluru,2025-06-21
+1904,2725,Clothing,34710,7,15,12457,Debit Card,Bengaluru,2025-06-22
+1905,2525,Furniture,10158,9,5,4879,UPI,Bengaluru,2025-06-23
+1906,2473,Clothing,9201,6,0,28459,Cash,Delhi,2025-06-24
+1907,2027,Clothing,12597,1,0,82518,Credit Card,Hyderabad,2025-06-25
+1908,4125,Electronics,4758,7,20,27605,Cash,Hyderabad,2025-06-26
+1909,2364,Books,11481,3,10,1377,UPI,Bengaluru,2025-06-27
+1910,4713,Furniture,40412,5,15,48853,Net Banking,Delhi,2025-06-28
+1911,2525,Clothing,40586,4,15,84288,Net Banking,Delhi,2025-06-29
+1912,4746,Electronics,46719,5,10,97370,Debit Card,Bengaluru,2025-06-30
+1913,3335,Groceries,17254,5,0,85085,UPI,Mumbai,2025-07-01
+1914,2882,Furniture,19639,6,0,83808,Cash,Bengaluru,2025-07-02
+1915,3030,Clothing,11877,6,5,52067,Cash,Mumbai,2025-07-03
+1916,3026,Books,34496,8,20,58413,Net Banking,Bengaluru,2025-07-04
+1917,3646,Electronics,30473,8,20,3137,Net Banking,Mumbai,2025-07-05
+1918,2918,Clothing,33254,9,20,73278,Credit Card,Mumbai,2025-07-06
+1919,4797,Books,6131,8,5,42525,Net Banking,Bengaluru,2025-07-07
+1920,4410,Clothing,28097,2,20,82964,Credit Card,Mumbai,2025-07-08
+1921,3774,Furniture,6539,1,10,29242,Cash,Chennai,2025-07-09
+1922,3531,Furniture,22885,2,5,12331,Credit Card,Hyderabad,2025-07-10
+1923,4853,Furniture,13492,2,10,85592,Credit Card,Delhi,2025-07-11
+1924,4786,Electronics,28769,3,5,91379,Debit Card,Mumbai,2025-07-12
+1925,3906,Furniture,29039,7,20,88870,Net Banking,Mumbai,2025-07-13
+1926,3215,Books,2382,2,10,47262,Credit Card,Delhi,2025-07-14
+1927,3654,Clothing,34724,1,10,99458,Cash,Mumbai,2025-07-15
+1928,2484,Groceries,48538,6,10,89241,UPI,Delhi,2025-07-16
+1929,4075,Books,24464,9,5,19330,Credit Card,Bengaluru,2025-07-17
+1930,2713,Books,2098,3,15,55544,Net Banking,Chennai,2025-07-18
+1931,3062,Furniture,31805,6,20,74448,Debit Card,Chennai,2025-07-19
+1932,3976,Electronics,38344,3,10,69702,Cash,Hyderabad,2025-07-20
+1933,3296,Clothing,9528,1,15,37545,Debit Card,Mumbai,2025-07-21
+1934,3254,Electronics,37537,5,20,86822,UPI,Hyderabad,2025-07-22
+1935,4133,Clothing,12436,4,20,71551,Credit Card,Bengaluru,2025-07-23
+1936,2125,Clothing,9442,7,10,27127,Credit Card,Chennai,2025-07-24
+1937,4859,Electronics,39932,6,10,15698,Net Banking,Bengaluru,2025-07-25
+1938,2536,Books,7546,7,5,70021,Credit Card,Bengaluru,2025-07-26
+1939,4192,Clothing,38492,5,15,29975,Cash,Mumbai,2025-07-27
+1940,4072,Electronics,7561,4,15,19903,UPI,Bengaluru,2025-07-28
+1941,3603,Clothing,34687,7,10,4181,Debit Card,Chennai,2025-07-29
+1942,2066,Groceries,10616,7,20,92055,UPI,Hyderabad,2025-07-30
+1943,2232,Books,13849,6,10,93622,Credit Card,Chennai,2025-07-31
+1944,4156,Furniture,17614,8,20,42792,Debit Card,Mumbai,2025-08-01
+1945,3169,Clothing,35526,4,20,6129,Net Banking,Chennai,2025-08-02
+1946,4158,Groceries,36368,5,10,93746,UPI,Delhi,2025-08-03
+1947,4275,Furniture,25050,4,0,96364,Debit Card,Hyderabad,2025-08-04
+1948,2110,Furniture,34988,1,15,78314,Debit Card,Delhi,2025-08-05
+1949,3493,Clothing,36888,8,20,8917,Debit Card,Delhi,2025-08-06
+1950,4081,Electronics,10313,1,20,35265,Cash,Mumbai,2025-08-07
+1951,2622,Clothing,36127,5,0,74999,UPI,Bengaluru,2025-08-08
+1952,4795,Groceries,28111,6,5,57074,Debit Card,Delhi,2025-08-09
+1953,4642,Furniture,42949,6,0,91045,UPI,Chennai,2025-08-10
+1954,4472,Clothing,34691,5,0,28175,Debit Card,Bengaluru,2025-08-11
+1955,4660,Electronics,17958,3,20,72767,Net Banking,Chennai,2025-08-12
+1956,3541,Clothing,18726,5,15,41063,Net Banking,Chennai,2025-08-13
+1957,4739,Books,13567,8,0,11832,Net Banking,Bengaluru,2025-08-14
+1958,3305,Electronics,39858,2,5,19677,Credit Card,Bengaluru,2025-08-15
+1959,3761,Groceries,3234,6,10,89754,Debit Card,Chennai,2025-08-16
+1960,3975,Furniture,16843,9,0,68947,Credit Card,Mumbai,2025-08-17
+1961,4362,Clothing,15534,8,0,57604,UPI,Hyderabad,2025-08-18
+1962,2876,Electronics,47875,8,5,84835,Credit Card,Hyderabad,2025-08-19
+1963,3989,Books,10333,8,15,81230,UPI,Mumbai,2025-08-20
+1964,3312,Electronics,49246,7,0,5451,UPI,Bengaluru,2025-08-21
+1965,3460,Books,1241,8,0,28833,UPI,Chennai,2025-08-22
+1966,4709,Groceries,18119,6,15,22173,Credit Card,Hyderabad,2025-08-23
+1967,4324,Furniture,20484,2,5,41370,Debit Card,Chennai,2025-08-24
+1968,3733,Groceries,43003,2,0,71601,Credit Card,Mumbai,2025-08-25
+1969,3605,Clothing,45834,8,15,23321,Debit Card,Chennai,2025-08-26
+1970,3526,Electronics,36229,1,0,25994,Debit Card,Mumbai,2025-08-27
+1971,4671,Books,23067,6,10,99977,UPI,Bengaluru,2025-08-28
+1972,4563,Books,40703,6,20,74660,Credit Card,Mumbai,2025-08-29
+1973,4890,Electronics,11272,4,10,1335,Debit Card,Mumbai,2025-08-30
+1974,4397,Electronics,16490,3,0,19146,Net Banking,Hyderabad,2025-08-31
+1975,3630,Clothing,3367,3,5,77860,Debit Card,Chennai,2025-09-01
+1976,4870,Groceries,39432,1,20,37835,Net Banking,Hyderabad,2025-09-02
+1977,3160,Books,26267,3,10,69851,Credit Card,Delhi,2025-09-03
+1978,2758,Clothing,21412,4,15,2929,Credit Card,Mumbai,2025-09-04
+1979,4946,Groceries,27940,5,5,42450,Credit Card,Delhi,2025-09-05
+1980,2242,Clothing,19090,3,10,61154,Debit Card,Hyderabad,2025-09-06
+1981,4590,Books,44279,6,15,68643,Cash,Chennai,2025-09-07
+1982,3063,Electronics,6006,5,0,91686,Debit Card,Hyderabad,2025-09-08
+1983,2228,Electronics,48896,3,15,98389,Debit Card,Chennai,2025-09-09
+1984,4595,Groceries,40479,6,10,78027,UPI,Chennai,2025-09-10
+1985,2919,Furniture,17397,6,10,87204,UPI,Bengaluru,2025-09-11
+1986,3246,Groceries,2111,8,0,31599,Debit Card,Mumbai,2025-09-12
+1987,2005,Furniture,44114,2,15,39885,Net Banking,Hyderabad,2025-09-13
+1988,2467,Clothing,46658,1,15,36419,UPI,Chennai,2025-09-14
+1989,3755,Clothing,11838,4,0,97452,Debit Card,Hyderabad,2025-09-15
+1990,2074,Books,28897,7,15,61282,Cash,Hyderabad,2025-09-16
+1991,2003,Furniture,47598,3,0,71616,Net Banking,Chennai,2025-09-17
+1992,3870,Books,11220,3,5,73090,Credit Card,Delhi,2025-09-18
+1993,2645,Electronics,8867,5,10,90126,Debit Card,Mumbai,2025-09-19
+1994,2117,Furniture,22952,5,5,40887,Debit Card,Mumbai,2025-09-20
+1995,4928,Groceries,13803,3,20,16323,Net Banking,Bengaluru,2025-09-21
+1996,3629,Electronics,1029,9,20,46515,UPI,Bengaluru,2025-09-22
+1997,4551,Electronics,12051,4,20,15839,UPI,Bengaluru,2025-09-23
+1998,4021,Groceries,26139,3,0,3991,UPI,Mumbai,2025-09-24
+1999,2946,Electronics,48713,2,15,1206,Credit Card,Delhi,2025-09-25
+2000,4621,Furniture,29604,9,5,97993,Net Banking,Mumbai,2025-09-26
+2001,3464,Books,17538,4,5,16228,Net Banking,Mumbai,2025-09-27
+2002,2193,Electronics,48615,3,5,7497,UPI,Mumbai,2025-09-28
+2003,2846,Furniture,5844,7,5,60908,UPI,Mumbai,2025-09-29
+2004,4762,Clothing,18384,8,20,58597,Cash,Delhi,2025-09-30
+2005,3415,Furniture,42517,2,5,39023,Cash,Bengaluru,2025-10-01
+2006,3458,Books,39848,7,15,25663,Debit Card,Hyderabad,2025-10-02
+2007,4220,Furniture,7169,5,20,18218,Debit Card,Bengaluru,2025-10-03
+2008,3668,Groceries,42459,5,5,88008,Net Banking,Bengaluru,2025-10-04
+2009,4373,Books,19899,3,0,84267,Net Banking,Hyderabad,2025-10-05
+2010,3433,Clothing,33310,5,10,40119,Credit Card,Mumbai,2025-10-06
+2011,3141,Groceries,28326,2,10,12626,Credit Card,Delhi,2025-10-07
+2012,4883,Furniture,4752,4,10,89631,Cash,Delhi,2025-10-08
+2013,3810,Books,24423,6,20,65426,Debit Card,Bengaluru,2025-10-09
+2014,2723,Clothing,42238,1,5,41133,Cash,Hyderabad,2025-10-10
+2015,2224,Groceries,7697,4,20,78154,Cash,Chennai,2025-10-11
+2016,2531,Clothing,47193,6,15,3817,Debit Card,Mumbai,2025-10-12
+2017,2112,Furniture,37326,9,0,45480,Credit Card,Bengaluru,2025-10-13
+2018,4187,Clothing,6691,2,0,44615,Debit Card,Delhi,2025-10-14
+2019,2558,Electronics,49214,7,10,62146,UPI,Hyderabad,2025-10-15
+2020,4048,Groceries,25933,6,10,43658,UPI,Hyderabad,2025-10-16
+2021,4137,Clothing,11926,2,10,56463,UPI,Bengaluru,2025-10-17
+2022,2653,Furniture,26517,8,5,48131,Net Banking,Chennai,2025-10-18
+2023,2319,Furniture,18793,7,15,49816,Credit Card,Delhi,2025-10-19
+2024,3573,Clothing,14238,5,15,59842,Credit Card,Bengaluru,2025-10-20
+2025,3828,Furniture,2269,5,15,16004,Net Banking,Chennai,2025-10-21
+2026,3917,Books,18656,7,15,69093,Cash,Hyderabad,2025-10-22
+2027,2138,Books,22152,9,10,27160,UPI,Mumbai,2025-10-23
+2028,4892,Books,6413,9,0,37696,UPI,Delhi,2025-10-24
+2029,4026,Electronics,8415,9,10,66438,Cash,Delhi,2025-10-25
+2030,4306,Clothing,8136,6,15,9105,Debit Card,Chennai,2025-10-26
+2031,2901,Electronics,31878,6,10,57888,Debit Card,Bengaluru,2025-10-27
+2032,2689,Furniture,27834,3,15,81797,Credit Card,Hyderabad,2025-10-28
+2033,4039,Electronics,23273,1,20,56001,Net Banking,Chennai,2025-10-29
+2034,2009,Furniture,30503,7,0,53809,Credit Card,Mumbai,2025-10-30
+2035,2260,Furniture,885,4,20,27543,Debit Card,Mumbai,2025-10-31
+2036,3942,Groceries,6239,1,5,34135,Cash,Mumbai,2025-11-01
+2037,3673,Books,6444,8,10,79815,Credit Card,Chennai,2025-11-02
+2038,4219,Furniture,18900,6,5,81191,UPI,Hyderabad,2025-11-03
+2039,4945,Groceries,25472,6,10,33632,UPI,Delhi,2025-11-04
+2040,4060,Books,20638,2,20,89887,Cash,Bengaluru,2025-11-05
+2041,3191,Furniture,15073,1,15,15866,Debit Card,Delhi,2025-11-06
+2042,3619,Furniture,5719,2,15,94444,UPI,Hyderabad,2025-11-07
+2043,2320,Electronics,34804,4,10,72607,UPI,Delhi,2025-11-08
+2044,3342,Electronics,36675,2,15,63080,Net Banking,Chennai,2025-11-09
+2045,3636,Books,40019,1,20,58389,Credit Card,Mumbai,2025-11-10
+2046,4376,Furniture,42361,7,15,80053,Debit Card,Hyderabad,2025-11-11
+2047,4832,Clothing,45223,8,20,39736,Credit Card,Hyderabad,2025-11-12
+2048,4824,Electronics,27816,6,5,4650,Debit Card,Delhi,2025-11-13
+2049,3994,Books,3336,4,20,19923,UPI,Chennai,2025-11-14
+2050,4958,Furniture,15948,6,0,4637,Net Banking,Delhi,2025-11-15
+2051,3943,Furniture,2452,3,0,30492,Credit Card,Delhi,2025-11-16
+2052,4038,Clothing,2032,8,0,94938,UPI,Hyderabad,2025-11-17
+2053,3118,Books,11013,2,10,45421,Debit Card,Delhi,2025-11-18
+2054,3604,Furniture,8656,5,10,79869,Credit Card,Mumbai,2025-11-19
+2055,4365,Electronics,21400,1,10,67417,Credit Card,Delhi,2025-11-20
+2056,2235,Clothing,5598,6,20,74190,UPI,Mumbai,2025-11-21
+2057,3969,Books,10682,2,10,34735,Credit Card,Hyderabad,2025-11-22
+2058,2333,Clothing,46733,4,5,79475,Net Banking,Chennai,2025-11-23
+2059,3908,Electronics,9669,6,0,19622,Net Banking,Mumbai,2025-11-24
+2060,2375,Books,4957,8,20,24456,UPI,Chennai,2025-11-25
+2061,3160,Clothing,440,8,0,64379,Debit Card,Chennai,2025-11-26
+2062,4635,Groceries,44049,6,10,59060,UPI,Mumbai,2025-11-27
+2063,3570,Electronics,16866,4,20,83300,Net Banking,Hyderabad,2025-11-28
+2064,4560,Electronics,26232,8,15,69185,Cash,Bengaluru,2025-11-29
+2065,3319,Electronics,8591,8,5,25160,Cash,Chennai,2025-11-30
+2066,4965,Groceries,238,1,10,86564,Credit Card,Chennai,2025-12-01
+2067,3855,Groceries,458,4,10,1668,Credit Card,Hyderabad,2025-12-02
+2068,3372,Furniture,9814,4,5,45624,Cash,Hyderabad,2025-12-03
+2069,2872,Clothing,19940,7,5,36397,Net Banking,Delhi,2025-12-04
+2070,3252,Furniture,34495,7,15,15532,Credit Card,Hyderabad,2025-12-05
+2071,4317,Clothing,30754,8,10,53297,UPI,Chennai,2025-12-06
+2072,3851,Groceries,25979,5,10,35794,UPI,Mumbai,2025-12-07
+2073,4845,Groceries,16096,7,0,44327,Net Banking,Bengaluru,2025-12-08
+2074,3314,Furniture,37872,8,20,4016,Credit Card,Delhi,2025-12-09
+2075,2724,Books,26862,9,20,20251,UPI,Mumbai,2025-12-10
+2076,4052,Furniture,13383,3,0,30873,Credit Card,Bengaluru,2025-12-11
+2077,4898,Clothing,39520,3,20,30770,Credit Card,Bengaluru,2025-12-12
+2078,2077,Furniture,19654,4,5,10886,UPI,Bengaluru,2025-12-13
+2079,4621,Electronics,20319,5,20,65317,Cash,Mumbai,2025-12-14
+2080,2131,Clothing,35019,1,20,65684,UPI,Delhi,2025-12-15
+2081,2600,Clothing,9529,7,0,80193,Net Banking,Delhi,2025-12-16
+2082,3772,Books,46940,9,15,38379,Debit Card,Bengaluru,2025-12-17
+2083,3065,Groceries,44795,8,20,50097,UPI,Mumbai,2025-12-18
+2084,4136,Clothing,39773,5,20,39632,Credit Card,Bengaluru,2025-12-19
+2085,4449,Groceries,19318,4,15,4126,Credit Card,Hyderabad,2025-12-20
+2086,4343,Furniture,12552,7,0,86436,UPI,Delhi,2025-12-21
+2087,3863,Electronics,49080,5,15,82015,Debit Card,Chennai,2025-12-22
+2088,3318,Books,19051,7,0,77565,UPI,Bengaluru,2025-12-23
+2089,2615,Groceries,1407,1,5,55890,Debit Card,Hyderabad,2025-12-24
+2090,4847,Clothing,14952,1,0,17145,Debit Card,Delhi,2025-12-25
+2091,4469,Groceries,25332,3,5,92460,Net Banking,Mumbai,2025-12-26
+2092,3888,Clothing,35528,2,5,54644,Credit Card,Delhi,2025-12-27
+2093,3046,Groceries,43271,2,0,13882,Credit Card,Mumbai,2025-12-28
+2094,2574,Clothing,26585,7,10,4525,Debit Card,Mumbai,2025-12-29
+2095,4190,Furniture,10338,2,0,43726,Credit Card,Bengaluru,2025-12-30
+2096,2992,Clothing,39075,4,20,79880,Cash,Bengaluru,2025-12-31
+2097,4712,Clothing,1240,2,20,70211,Debit Card,Delhi,2026-01-01
+2098,4192,Electronics,24942,6,10,96555,Credit Card,Hyderabad,2026-01-02
+2099,3248,Clothing,26521,8,5,75210,Cash,Delhi,2026-01-03
+2100,2502,Electronics,1808,4,10,3943,Net Banking,Chennai,2026-01-04
+2101,3997,Books,3730,5,20,21895,Credit Card,Mumbai,2026-01-05
+2102,2820,Electronics,19695,4,10,11225,Cash,Mumbai,2026-01-06
+2103,4151,Furniture,10585,3,0,33961,UPI,Bengaluru,2026-01-07
+2104,3970,Electronics,28408,5,10,41615,UPI,Hyderabad,2026-01-08
+2105,2197,Books,44889,9,5,97387,Cash,Bengaluru,2026-01-09
+2106,3669,Furniture,26186,8,0,84232,Debit Card,Chennai,2026-01-10
+2107,4626,Groceries,16959,8,15,80290,Debit Card,Delhi,2026-01-11
+2108,4438,Groceries,7784,8,20,80057,Credit Card,Delhi,2026-01-12
+2109,3202,Electronics,25652,8,20,71760,UPI,Hyderabad,2026-01-13
+2110,4601,Electronics,1307,7,10,29190,Debit Card,Bengaluru,2026-01-14
+2111,3471,Books,46199,8,0,1907,Debit Card,Bengaluru,2026-01-15
+2112,3646,Books,2060,8,15,74068,UPI,Chennai,2026-01-16
+2113,3692,Clothing,657,8,0,59060,Net Banking,Delhi,2026-01-17
+2114,3312,Books,29789,7,20,47840,Debit Card,Bengaluru,2026-01-18
+2115,4035,Clothing,48751,1,0,18294,Cash,Hyderabad,2026-01-19
+2116,2477,Furniture,13993,4,15,20381,Credit Card,Delhi,2026-01-20
+2117,3254,Electronics,32372,4,10,86792,Debit Card,Chennai,2026-01-21
+2118,2922,Furniture,982,5,5,95452,Debit Card,Hyderabad,2026-01-22
+2119,2419,Books,37629,6,0,50203,Net Banking,Mumbai,2026-01-23
+2120,4204,Furniture,38735,4,5,44854,Cash,Chennai,2026-01-24
+2121,4597,Furniture,29635,2,20,91788,Credit Card,Hyderabad,2026-01-25
+2122,3120,Furniture,12969,6,10,78962,Debit Card,Bengaluru,2026-01-26
+2123,2950,Books,7266,8,10,99801,Credit Card,Mumbai,2026-01-27
+2124,4336,Furniture,13082,8,0,14890,UPI,Chennai,2026-01-28
+2125,3277,Clothing,40797,7,10,87975,Debit Card,Bengaluru,2026-01-29
+2126,4243,Books,38215,6,0,27807,Debit Card,Mumbai,2026-01-30
+2127,4645,Furniture,7369,2,0,96864,UPI,Delhi,2026-01-31
+2128,3857,Books,28164,7,5,94549,Net Banking,Bengaluru,2026-02-01
+2129,2516,Groceries,13627,5,10,25002,Debit Card,Hyderabad,2026-02-02
+2130,3658,Clothing,2554,6,0,96099,Credit Card,Chennai,2026-02-03
+2131,3865,Furniture,20978,8,5,22986,Cash,Mumbai,2026-02-04
+2132,4912,Groceries,13091,8,15,38758,Credit Card,Bengaluru,2026-02-05
+2133,3141,Groceries,2908,3,5,58216,Net Banking,Delhi,2026-02-06
+2134,4853,Books,39510,7,5,97728,Cash,Chennai,2026-02-07
+2135,3932,Groceries,36693,1,0,81994,Credit Card,Chennai,2026-02-08
+2136,2814,Clothing,36404,1,20,83268,Credit Card,Bengaluru,2026-02-09
+2137,4275,Clothing,30486,7,20,11248,UPI,Delhi,2026-02-10
+2138,3900,Electronics,48177,9,20,63285,Net Banking,Mumbai,2026-02-11
+2139,4263,Clothing,3902,7,5,76550,UPI,Bengaluru,2026-02-12
+2140,4995,Groceries,28853,5,0,23238,Cash,Mumbai,2026-02-13
+2141,4062,Clothing,21183,8,10,74731,UPI,Chennai,2026-02-14
+2142,4094,Books,18454,2,5,74106,Net Banking,Mumbai,2026-02-15
+2143,4371,Electronics,22290,9,5,93801,Debit Card,Delhi,2026-02-16
+2144,4891,Groceries,6242,6,0,42162,Debit Card,Hyderabad,2026-02-17
+2145,2129,Electronics,28498,9,15,96797,Cash,Delhi,2026-02-18
+2146,2094,Groceries,41962,2,5,82734,Debit Card,Mumbai,2026-02-19
+2147,4674,Books,33232,3,15,15623,UPI,Bengaluru,2026-02-20
+2148,4802,Electronics,19603,8,15,26116,Cash,Chennai,2026-02-21
+2149,3955,Furniture,48556,1,20,11682,Net Banking,Hyderabad,2026-02-22
+2150,2793,Groceries,34731,7,0,90869,Cash,Bengaluru,2026-02-23
+2151,3834,Furniture,16599,7,15,99378,Cash,Bengaluru,2026-02-24
+2152,4116,Electronics,39952,1,0,62513,Credit Card,Delhi,2026-02-25
+2153,3683,Furniture,8116,9,20,31831,Credit Card,Mumbai,2026-02-26
+2154,2010,Furniture,2484,8,0,46598,Cash,Delhi,2026-02-27
+2155,3865,Electronics,15172,4,5,26628,Debit Card,Mumbai,2026-02-28
+2156,4919,Books,36803,5,15,32056,Credit Card,Delhi,2026-03-01
+2157,4597,Furniture,45995,2,0,88005,Net Banking,Bengaluru,2026-03-02
+2158,2711,Furniture,14582,9,10,22376,UPI,Chennai,2026-03-03
+2159,4070,Books,40610,6,0,9449,Credit Card,Mumbai,2026-03-04
+2160,2814,Furniture,49033,3,15,52462,Cash,Hyderabad,2026-03-05
+2161,2345,Furniture,21926,7,20,90554,Debit Card,Hyderabad,2026-03-06
+2162,4349,Furniture,2590,9,20,71706,UPI,Bengaluru,2026-03-07
+2163,2362,Clothing,46192,3,15,24599,Credit Card,Delhi,2026-03-08
+2164,4443,Books,25618,2,5,13216,Debit Card,Delhi,2026-03-09
+2165,4265,Furniture,24145,7,5,53111,Debit Card,Bengaluru,2026-03-10
+2166,4188,Books,27010,7,20,39385,Debit Card,Hyderabad,2026-03-11
+2167,2984,Groceries,24666,4,20,53644,Cash,Hyderabad,2026-03-12
+2168,3639,Groceries,34005,9,15,65720,Net Banking,Delhi,2026-03-13
+2169,2827,Furniture,27203,8,5,8337,Debit Card,Mumbai,2026-03-14
+2170,4730,Books,36288,1,20,49855,UPI,Chennai,2026-03-15
+2171,2355,Books,5945,1,5,47799,Credit Card,Mumbai,2026-03-16
+2172,3347,Books,21262,5,20,19659,UPI,Hyderabad,2026-03-17
+2173,4935,Clothing,36774,6,0,51512,Cash,Mumbai,2026-03-18
+2174,3863,Groceries,19437,3,10,59805,Cash,Chennai,2026-03-19
+2175,2126,Books,22413,9,0,87596,UPI,Mumbai,2026-03-20
+2176,2603,Books,27043,6,20,17606,Net Banking,Mumbai,2026-03-21
+2177,3928,Clothing,12513,4,10,58623,Cash,Mumbai,2026-03-22
+2178,3013,Clothing,376,7,10,9220,Cash,Mumbai,2026-03-23
+2179,2050,Books,17711,8,20,38161,UPI,Bengaluru,2026-03-24
+2180,4826,Electronics,39205,9,20,94398,Cash,Hyderabad,2026-03-25
+2181,3430,Books,12044,6,5,94294,Net Banking,Chennai,2026-03-26
+2182,3792,Books,16006,6,20,87818,Net Banking,Hyderabad,2026-03-27
+2183,4861,Clothing,49947,8,15,21620,Net Banking,Bengaluru,2026-03-28
+2184,3636,Clothing,20636,5,20,20290,Credit Card,Bengaluru,2026-03-29
+2185,3645,Books,27910,3,15,59155,Net Banking,Bengaluru,2026-03-30
+2186,4467,Books,12406,3,20,60143,Net Banking,Bengaluru,2026-03-31
+2187,3205,Books,10603,6,5,93948,Credit Card,Mumbai,2026-04-01
+2188,4872,Clothing,19325,2,15,47874,Debit Card,Hyderabad,2026-04-02
+2189,3854,Books,37076,6,0,43407,Cash,Delhi,2026-04-03
+2190,2566,Books,11690,6,15,50571,Net Banking,Chennai,2026-04-04
+2191,4418,Furniture,10986,8,5,35312,Cash,Bengaluru,2026-04-05
+2192,2935,Electronics,12966,7,15,50070,UPI,Hyderabad,2026-04-06
+2193,3934,Groceries,1188,8,20,51401,Cash,Bengaluru,2026-04-07
+2194,4708,Electronics,3463,9,20,60686,Credit Card,Bengaluru,2026-04-08
+2195,3332,Furniture,32892,6,5,50751,Cash,Bengaluru,2026-04-09
+2196,2201,Groceries,9864,3,10,65671,Cash,Bengaluru,2026-04-10
+2197,4360,Books,20720,3,20,36660,Cash,Bengaluru,2026-04-11
+2198,2116,Furniture,42827,1,0,19656,Debit Card,Chennai,2026-04-12
+2199,2936,Books,13035,5,5,76708,Debit Card,Hyderabad,2026-04-13
+2200,2574,Clothing,8168,4,15,80480,UPI,Bengaluru,2026-04-14
